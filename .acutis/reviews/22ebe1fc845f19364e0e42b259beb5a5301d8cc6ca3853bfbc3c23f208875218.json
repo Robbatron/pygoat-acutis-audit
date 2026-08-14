@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "22ebe1fc845f19364e0e42b259beb5a5301d8cc6ca3853bfbc3c23f208875218",
+  "reason": "The view passes only a hard-coded template name to Django's render with no context dict, so no user-controlled data (including the request object) flows into the rendered output beyond Django's autoescaped default context; labeling render as SafeOutput is sound here.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "PUpUfHz3ZrjLkIe2S3538M44oxJIENps4PP3mlxCLVTJvLI78jw0S71sZbVJmZwqi2xpLGJTD+sIPLRY9GSgDw=="
+  },
+  "verdict": "upheld"
+}

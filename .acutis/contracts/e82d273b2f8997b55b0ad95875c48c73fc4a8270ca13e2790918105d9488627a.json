@@ -1,0 +1,61 @@
+{
+  "chunk_hash": "e82d273b2f8997b55b0ad95875c48c73fc4a8270ca13e2790918105d9488627a",
+  "contract": {
+    "sinks": [
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "HTTPHeader",
+        "name": "response.set_cookie"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "jwt.encode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.datetime.utcnow"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.timedelta"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.COOKIES"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "jwt.decode",
+        "transformation_effect": "VerifiesSignature"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 1110,
+    "path": "introduction/views.py",
+    "start_line": 1090
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "ENnzRQ5iCE+R9NSNA3D3Bc0sxJCfCIY2vGijNMTU3jIAtNFGbmcQwaX7etn/UggY57RECDlD4nWibcaJBMO+CQ=="
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "0c8091f8dbe6c7b34bfdd957b50aca7687cba0220f8075f8f7b1912dcc13afe0",
+  "reason": "The view passes only a hardcoded template path to render with no context dictionary; no request-derived data reaches any sink, so the empty sources list and the render sink declaration are accurate. The only defect is functional (non-GET requests implicitly return None), which is not an injection flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "dYuT1d8o4DpTOtqRyYw+nkYJRd/RdT+wj/owr7QZbmfA1PeLeonyGqCBTGXE0cGwvlBl73wh/bExuuH99oJMDQ=="
+  },
+  "verdict": "upheld"
+}

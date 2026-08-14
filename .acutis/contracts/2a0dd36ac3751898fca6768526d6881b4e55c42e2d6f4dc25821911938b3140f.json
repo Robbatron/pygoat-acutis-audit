@@ -1,0 +1,49 @@
+{
+  "chunk_hash": "2a0dd36ac3751898fca6768526d6881b4e55c42e2d6f4dc25821911938b3140f",
+  "contract": {
+    "sinks": [
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.user"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "Challenge.objects.get",
+        "transformation_effect": "ParameterizesSQL"
+      },
+      {
+        "name": "UserChallenge.objects.get",
+        "transformation_effect": "ParameterizesSQL"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 25,
+    "path": "challenge/views.py",
+    "start_line": 12
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "gljK6PcgZWdrecP66OtwE+4dECAsahThJJXh1bkYnN6FkpMpuV4vK13sYijkFGxWyZ/o0GIC4I/visuCC/DpDw=="
+  }
+}

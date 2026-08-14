@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "6b8ecdb01d3caaf04e8fe11f5c9f4cd3c11544ed0fc3593bc7229984d395fea0",
+  "reason": "The view renders a hardcoded template name with no context data, so no user-controlled input reaches any interpreting sink; the request object passed to render is used only for standard context processing, not as tainted output. The only defect is a non-security one: non-GET requests return None, causing a 500.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "w9B4R+dtGgWbo/qFtk22yyO+RdwDWiVlPOU9db1chXZ6O0+aWMFpK72AAbJmARPIIHIoi7jhrYMvZ5vYXxV+DQ=="
+  },
+  "verdict": "upheld"
+}

@@ -1,0 +1,47 @@
+{
+  "chunk_hash": "72e99e5b38077d2f90e053dd74628fecc5a08760284bbfd3a0c984a01ff7fe24",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "os.getcwd"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "os.listdir"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "os.remove"
+      },
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "rmtree"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 94,
+    "path": "uninstaller.py",
+    "start_line": 73
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "gR0yiTG6sWiWb5Ta6EUX9HHyxN+14mHqn8ytig3+rju1b9xPauOZTbVwdHPK5V9UYhAw8Cmlr1Og6qpsGt3hBQ=="
+  }
+}

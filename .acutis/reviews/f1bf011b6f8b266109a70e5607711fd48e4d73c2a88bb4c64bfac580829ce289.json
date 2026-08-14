@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "f1bf011b6f8b266109a70e5607711fd48e4d73c2a88bb4c64bfac580829ce289",
+  "reason": "The view reads only request.user.is_authenticated (a boolean auth-state flag, not attacker-controlled tainted data) and passes no user input into render() or redirect(), which are given a static template name and a static URL name respectively, so there is no source-to-sink flow to neutralize.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "+7XUhMz8F1RFa9rK0BiBPvrNb2y1OZhlzKHwLbsuyaKruUpA/KzZJFqQE8zl6T8RtBGSywuEL1TDGA83sRINCg=="
+  },
+  "verdict": "upheld"
+}

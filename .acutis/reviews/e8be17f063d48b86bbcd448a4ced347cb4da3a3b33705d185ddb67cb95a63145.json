@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "e8be17f063d48b86bbcd448a4ced347cb4da3a3b33705d185ddb67cb95a63145",
+  "reason": "Both sink arguments are hardcoded literals \u2014 render receives a static template path with no context data and redirect receives the constant 'login' \u2014 so no user-controlled input reaches either sink; the empty sources list is accurate for this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "+P1ZnzZgsfnq1I9nR5krad5Uud1dT8NBIQuxkTQboxe51ZUV4rAO3Ss0hwNb4UhDfUotSCubNaf65gvJ+IHRDg=="
+  },
+  "verdict": "upheld"
+}

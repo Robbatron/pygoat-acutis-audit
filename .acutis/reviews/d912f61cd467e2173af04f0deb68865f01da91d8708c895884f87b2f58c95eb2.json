@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "d912f61cd467e2173af04f0deb68865f01da91d8708c895884f87b2f58c95eb2",
+  "reason": "The only source (checkbox.value) is narrowed by parseInt to a number and used solely for arithmetic comparison; no user-controlled data reaches any sink \u2014 the alert, getElementById, classList.add, and style assignments all use hardcoded static strings, so there is no un-neutralized flow to any HTML/JS/URL/command interpretation.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "S3+wxbcfc5I5DrOevv8/EVDzjzE1cOmScAo7fVMa4bR5vKSlEHcAZC3zm6M4YO72uIbyoInUhCY3JNNahDTaDw=="
+  },
+  "verdict": "upheld"
+}

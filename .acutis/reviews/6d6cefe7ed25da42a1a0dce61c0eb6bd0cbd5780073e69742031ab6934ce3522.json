@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "6d6cefe7ed25da42a1a0dce61c0eb6bd0cbd5780073e69742031ab6934ce3522",
+  "reason": "The contract whitewashes random.choices as SafeOutput, but it is Python's non-cryptographic Mersenne Twister PRNG being used to mint an API credential (CWE-330/CWE-338): its output is predictable and recoverable from observed keys, so the security-sensitive operation is mislabeled and the certification of the code as safe does not hold; secrets.token_urlsafe or secrets.choice is required.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "RQq8gPlo1L7uip3IgkN82R9k0Q6AQ5vdV7d7akKZ4yfgBdOtC6xn9uIPQ2BMfILi2FFP/HhA0ngpOHJzSk7oCA=="
+  },
+  "verdict": "refuted"
+}

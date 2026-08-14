@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "9e0126e44010c9cc83f16358c042ea8e28566f25e254239eb27a254cfee6ac77",
+  "reason": "Both sink calls receive only hardcoded literals \u2014 render gets the constant template path 'Lab/A11/a11.html' with no context dict, and redirect gets the constant route name 'login'. The only request-derived value read (request.user.is_authenticated) is used solely as a branch condition and never flows into either sink, so the empty sources list omits nothing that reaches a dangerous operation.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "DgfnlSSJeLL/dwoI3RIJK6voAeND/J0pItUQxdKSRivMFNSVAS9wMocLnuLlbPPJUjj5WPC9qSRD+SfR4juTAg=="
+  },
+  "verdict": "upheld"
+}

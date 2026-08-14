@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "8d815d517147ad43451369adb0008e73ba05fa71033a2fbc23323c1faec07146",
+  "reason": "The view passes no user-controlled data anywhere: request.method is only compared for control flow, and render receives a static template name with no context dict, so there is no source-to-sink flow to neutralize. The only defect found is that non-GET requests return None (a 500-causing ValueError), which is a robustness issue, not an un-neutralized taint flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "W+Q5JwIZ1Em2c+QjcxcU1q2/j7uWOA3pFBAel+8ZQBA8TwK+ycgAzzD/mm4FNZ2P1+Stu5OySjWvwm7Fz0v8Bw=="
+  },
+  "verdict": "upheld"
+}

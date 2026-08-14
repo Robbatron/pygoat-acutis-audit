@@ -1,0 +1,96 @@
+{
+  "chunk_hash": "cddfa29f4a81267fdab39f2e8481daed5407d74e806c29e45f22e06eebb47149",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "BytesIO"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "Image.open"
+      },
+      {
+        "category": "CodeEvaluation",
+        "name": "ImageMath.eval"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "base64.b64encode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "base64.b64encode(bufferd_ref.getvalue()).decode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "base64.b64encode(buffered.getvalue()).decode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "bufferd_ref.getvalue"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "buffered.getvalue"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "img.convert"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "img.save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "img.split"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "output.save"
+      },
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.POST.get"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.POST.get"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 605,
+    "path": "introduction/views.py",
+    "start_line": 574
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "pYc23PKglLYvxLV7k8CHoIcqrTpA0t9tBVgIKmMvM0P9yloAx+cdwmIPTQBUcR18S8IldirmiactRnVXn99kDg=="
+  }
+}

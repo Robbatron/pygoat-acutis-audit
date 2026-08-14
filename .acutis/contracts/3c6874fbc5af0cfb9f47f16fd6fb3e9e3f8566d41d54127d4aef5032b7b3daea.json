@@ -1,0 +1,36 @@
+{
+  "chunk_hash": "3c6874fbc5af0cfb9f47f16fd6fb3e9e3f8566d41d54127d4aef5032b7b3daea",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.GET"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 1226,
+    "path": "introduction/views.py",
+    "start_line": 1220
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "gk/Zqaq7jh4PvDRbyRjugCwlAXLFHjIu6Z8FMllFpDGEheNsaEEElsF9pp8Wf5GvD3NXblSvUE2vJMigpsIjCQ=="
+  }
+}

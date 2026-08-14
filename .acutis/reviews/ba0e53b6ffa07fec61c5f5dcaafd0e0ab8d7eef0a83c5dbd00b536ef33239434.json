@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "ba0e53b6ffa07fec61c5f5dcaafd0e0ab8d7eef0a83c5dbd00b536ef33239434",
+  "reason": "The view takes no user-controlled input: render() outputs a static template with no context data, and redirect() is called with the hardcoded literal 'login', so there are no source-to-sink flows to neutralize.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Ir+xryejvHRZbg2pYcGth9lU7CoYsH/XFdHHevVSpTb7+2VDDFI7/yzMlXPSq3nOAs8CJ1tFGszC6n0cPl8yDA=="
+  },
+  "verdict": "upheld"
+}

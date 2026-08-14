@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "0961a2d80fa1b54216a13e22e35f466113cf518b77e5e5f39337ff41f559e200",
+  "reason": "The request object is never read: the template context is a hardcoded literal string and delete_cookie receives the constant 'userid', so there is no user-controlled data reaching the HttpResponse or header sink. The empty sources list is accurate and no un-neutralized flow exists.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "280daIiqCM9pC3Uxzb1qkAThpxKeipYEEgz4/3uG6Xol8vpa8A+kt3qqIIAg1bQIAjG1MBJpx/M3QzLW+KS9BQ=="
+  },
+  "verdict": "upheld"
+}

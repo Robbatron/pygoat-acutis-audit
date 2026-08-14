@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "217b9655bf3b917733e376ce5e90cb646f9631161d222ecef21d0304ea092240",
+  "reason": "The view renders a hard-coded template path with no context data; the request object is passed only as Django's render requires and never influences the template name or content. No user-controlled input reaches any interpreting sink, so the certification holds for this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "9BXcAXlTvM+T4nqC42laP18kfzFi4iKezO81yiZzMk8o8sWFLa3DsVuOM1uM9ggY+85s5c+D2rfkLIEHslhWAQ=="
+  },
+  "verdict": "upheld"
+}

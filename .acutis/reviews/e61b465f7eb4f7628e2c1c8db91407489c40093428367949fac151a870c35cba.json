@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "e61b465f7eb4f7628e2c1c8db91407489c40093428367949fac151a870c35cba",
+  "reason": "The only argument to redirect() is the constant 'login', and args/kwargs flow only to the wrapped view call, which is a pass-through rather than an operation that interprets input as HTML, SQL, a command, a path, or a URL. The undeclared request object (args[0].user.is_authenticated) is read only for a boolean branch and never reaches a sink, so no un-neutralized source-to-sink flow exists.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "2sky2DmAeRrAXJ+PwqUwRAQAhDTrL5/3OVEV237f56j1gn3wcq1t6ezIhroJmG5cVqz00UUknQMxbOTZqIdiBA=="
+  },
+  "verdict": "upheld"
+}

@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "db9798f05719e1601cdca98d216fcca569d973c7c390db0f0a21fa90578bf038",
+  "reason": "The view passes no user-controlled data anywhere: the template name is a hardcoded literal, no context dict is supplied to render, and request.method is only compared, never propagated. The only defect is a non-security one (non-GET requests return None, causing a 500), so the certification stands.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "a2kNbWvf+Vzdf2qf+tH/m+0Odg7McgbFecRkQ5DelfNEoTyuAxNJJ/+Cts+Y0KxxdKqAp/9Y3xR1560JAU/fAg=="
+  },
+  "verdict": "upheld"
+}

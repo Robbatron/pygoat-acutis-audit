@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "440296bd314c2a64406ce7383124b503155356b8a3e43ded2c4becc22f930c14",
+  "reason": "The user-controlled `q` (request.GET.get) is reflected into the rendered template via `{'query': q}` as arg-2 TemplateData, and no HTML-escaping transform is declared for that flow; the certification's safety rests entirely on Django auto-escaping in an unseen template literally named `xss_lab.html`, which by its very purpose almost certainly disables escaping (e.g. `|safe`/`autoescape off`), so a reflected XSS flow cannot be ruled out \u2014 and the stored `ceo`/`about` DB values raise the same un-neutralized second-order concern.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "hL4bI0f0YFsqP/xkPHCTb0435EnsIxITBjx3G3Y7hqR1OpJyu3+ZSWeJuJ8fGf6rBPpkv4izwdCc3ic71u9fCA=="
+  },
+  "verdict": "refuted"
+}

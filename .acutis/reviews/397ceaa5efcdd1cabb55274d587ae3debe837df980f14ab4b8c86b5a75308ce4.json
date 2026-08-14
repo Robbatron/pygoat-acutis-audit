@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "397ceaa5efcdd1cabb55274d587ae3debe837df980f14ab4b8c86b5a75308ce4",
+  "reason": "The contract declares zero sources, so the certification is vacuous: `password` is user-controlled input that was never modeled, meaning no flow was actually analyzed. Additionally, labeling hashlib.sha256 as SafeOutput mislabels the operation \u2014 a single unsalted, fast SHA-256 (with the reversed-hexdigest gimmick adding no security) is an inadequate password-hashing construction (CWE-916/CWE-759), so the sink does not neutralize the property that matters for password storage.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "oimFJxMavQix6FPQxgrqOmanhclKdrrfI6Wo8wgh+r0cYp7p3nAVdOSO9tUQR/magLhO0tl11dNG6GEX8p3gCQ=="
+  },
+  "verdict": "refuted"
+}

@@ -1,0 +1,89 @@
+{
+  "chunk_hash": "6c7e35058af8361597ada15e3dd33c9abd79ee950ba3200004249e4faa846fd6",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "Challenge.objects.get"
+      },
+      {
+        "category": "JSONOutput",
+        "name": "JsonResponse"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "UserChallenge"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "UserChallenge.objects.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "get_free_port"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "process.communicate"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "CommandExecution",
+        "name": "subprocess.Popen"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "user_chal.save"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "orm",
+        "name": "chal.docker_image"
+      },
+      {
+        "kind": "orm",
+        "name": "chal.docker_port"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "command.split",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "output.decode",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "output.decode('utf-8').strip",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 64,
+    "path": "challenge/views.py",
+    "start_line": 27
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "jvhrJJey+/KFbVzU/5ural2wjgDVrw+oPldarrlkCcKTT/D5CmwdaUOCNKSvuqgKoD70xKv24A42S+2HPQb7AA=="
+  }
+}

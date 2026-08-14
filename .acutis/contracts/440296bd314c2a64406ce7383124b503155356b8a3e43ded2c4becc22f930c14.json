@@ -1,0 +1,58 @@
+{
+  "chunk_hash": "440296bd314c2a64406ce7383124b503155356b8a3e43ded2c4becc22f930c14",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "request.GET.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "f[0].info_set.all"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "arg_roles": {
+          "0": "TemplateData",
+          "1": "TemplateSource",
+          "2": "TemplateData"
+        },
+        "category": "TemplateRenderer",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.GET.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "FAANG.objects.filter",
+        "transformation_effect": "ParameterizesSQL"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 103,
+    "path": "introduction/views.py",
+    "start_line": 93
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "K5Y3EUF8IPT+DSsXMphd3mVOBeJ3cx4tmvneMpWSw33e1hzKebr39MaVtxIGy072ZORwAWrzUIyxTVDG3GjjDw=="
+  }
+}

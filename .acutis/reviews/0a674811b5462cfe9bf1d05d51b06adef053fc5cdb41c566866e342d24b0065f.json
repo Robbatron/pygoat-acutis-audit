@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "0a674811b5462cfe9bf1d05d51b06adef053fc5cdb41c566866e342d24b0065f",
+  "reason": "The template name is a hardcoded string literal with no user-controlled inputs anywhere in the chunk; no framework request data, parameters, or other sources flow into the render_template sink, so there is no un-neutralized flow to refute.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "pbxE6RDBsRnfhe64Yzuuf9o/nOWrLvhzosOvDzPvEN7KmgIOLIwRSXoxlM6CNYDdK3ORUP937xqoyN7IqY4pBQ=="
+  },
+  "verdict": "upheld"
+}

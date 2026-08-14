@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "636459acefd8d2c2b294a9094d2fc1a6c4c9040a76d88814eb53129e431f91e9",
+  "reason": "The function only assigns constant string literals ('none', 'flex') to style.display on elements looked up by hardcoded IDs; there are no user-controlled inputs, no data flows into any sink, and no operation that interprets input as markup, code, or a query.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "M2f+wB3QfPwQY7Br1SCOuguUR5qcLvvOQ3lnxx5S0oL9vFLvx/P0mSaF1BVTDU1W/gX4ZICriYL2QGPVXGQwAA=="
+  },
+  "verdict": "upheld"
+}

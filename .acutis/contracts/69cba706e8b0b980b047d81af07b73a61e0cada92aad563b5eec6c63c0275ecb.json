@@ -1,0 +1,51 @@
+{
+  "chunk_hash": "69cba706e8b0b980b047d81af07b73a61e0cada92aad563b5eec6c63c0275ecb",
+  "contract": {
+    "sinks": [
+      {
+        "category": "FileSystemPath",
+        "name": "open"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "json.load"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "Challenge.objects.create"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "Challenge.objects.create(**challenge).save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "\"File not found: {}\".format"
+      },
+      {
+        "category": "LogOutput",
+        "name": "CommandError"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 20,
+    "path": "challenge/management/commands/populate_challenge.py",
+    "start_line": 9
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "pq8e/rYisXtnGOJ7Z88ZDPk5k3IpBfDq84k2r1wPy9eYH6hlS0NoPzbUeWCYSphq7rl99V85/8xIvynaU9dXCg=="
+  }
+}

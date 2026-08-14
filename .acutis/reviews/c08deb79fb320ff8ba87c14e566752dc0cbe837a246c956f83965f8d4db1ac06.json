@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "c08deb79fb320ff8ba87c14e566752dc0cbe837a246c956f83965f8d4db1ac06",
+  "reason": "All user input (username/password from request.POST via cleaned_data) flows only into authenticate/login (parameterized ORM operations), messages.* (plain strings escaped by Django template autoescaping at render time), and render with a hardcoded template where form output is autoescaped; the redirect target is a hardcoded route name, not user data. The only notable flow \u2014 username interpolated into messages.success \u2014 is neutralized by framework-default HTML escaping, so no declared-SafeOutput sink actually interprets tainted input as HTML, SQL, a URL, or code.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "WVDsA9vpWWwH6oVEKBsjlw/lI9qnqcKuDoJbr4uV5JGrAILJfKFqRAfZxRs8xKkvacp9nRZzMSaJBNMjKPaYDw=="
+  },
+  "verdict": "upheld"
+}

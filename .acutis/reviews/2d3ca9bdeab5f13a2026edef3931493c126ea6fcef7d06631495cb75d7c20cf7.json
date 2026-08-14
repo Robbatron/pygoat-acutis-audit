@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "2d3ca9bdeab5f13a2026edef3931493c126ea6fcef7d06631495cb75d7c20cf7",
+  "reason": "The view passes only a hardcoded template name to render with no context dictionary, and no request-derived data reaches any sink; the only request read (request.method) influences control flow, not output. The empty sources list and SafeOutput render sink are accurate for this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "K75L7TvHMPdbTkyYMjvXk/P4Pck4LqMpjY8L2Bfr8KGeJDNqtidEFYx3F0aN5yNFvEVSGC23rISU6RTBU91WCQ=="
+  },
+  "verdict": "upheld"
+}

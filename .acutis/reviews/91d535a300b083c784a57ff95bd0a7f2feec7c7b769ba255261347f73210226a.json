@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "91d535a300b083c784a57ff95bd0a7f2feec7c7b769ba255261347f73210226a",
+  "reason": "Both sink arguments are hardcoded constants ('login' and the literal template path), and the request object is only consulted for the boolean is_authenticated check, so no user-controlled data reaches either sink. The missing object-level authorization check is a real broken-access-control flaw, but it is outside the certified taint-flow property and does not refute the no-unneutralized-flow claim.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "MjJIncj7AwRfMOWOG9vK1KGDjpxR+PwwO5vqN9A1guiNU7sYkXfo7PwMER3KFXKMm96OnsF8tsm/S8AdFfwFAg=="
+  },
+  "verdict": "upheld"
+}

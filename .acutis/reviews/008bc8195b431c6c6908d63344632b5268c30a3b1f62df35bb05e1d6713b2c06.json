@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "008bc8195b431c6c6908d63344632b5268c30a3b1f62df35bb05e1d6713b2c06",
+  "reason": "The only user-controlled inputs (request.POST 'count' and 'ticket') never reach an injection-capable sink: 'count' is guarded by int() and used only in range(); 'ticket' is used solely in a membership test and is never reflected into the render() context, whose error/ticket values are all server-generated or static strings, and Django's render auto-escapes regardless. The lab's flaw is a business-logic/insecure-design issue, not an un-neutralized taint flow, so the injection-focused certification holds.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "V+cVZ0b3cdKBBdH3VBdIqu8LIeY/0zKbJNkOnTkYnXgqw9CgMEvaHT28LeTa2wueu0UN1OyzHfiSNWHmjv1FBQ=="
+  },
+  "verdict": "upheld"
+}

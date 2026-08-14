@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "35c1beaa511a43167c31ef841b505ca56814a21e181c7a500c028e09563d3d5d",
+  "reason": "The view renders a hardcoded template name with no context dictionary, so no user-controlled data (request params, headers, path) reaches the render sink; declaring render as SafeOutput is accurate here since nothing attacker-influenced flows into it. The only defect is a non-security one: non-GET requests return None (HTTP 500 in Django), which does not affect the certification.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "E+kIzmerY0y96m11DfkRQiviihE+zEUXHL739PygcXMSZOKIITIdnqmIkxw9py3neTl/z0EBYsAvRdKdI1rzBQ=="
+  },
+  "verdict": "upheld"
+}

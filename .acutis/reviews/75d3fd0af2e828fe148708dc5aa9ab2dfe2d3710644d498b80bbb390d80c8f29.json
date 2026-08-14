@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "75d3fd0af2e828fe148708dc5aa9ab2dfe2d3710644d498b80bbb390d80c8f29",
+  "reason": "The chunk merely returns self.username to its caller with no dangerous operation present \u2014 no HTML, SQL, command, path, URL, or code interpretation occurs here, so the empty sink list is accurate. The return value propagates taint to callers, but within this chunk there is no un-neutralized source-to-sink flow to certify against.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Tl+twWMCDk1MqgMFWIGOyeKKMiGrFxbbfmnycYMm2+NqMOsdPgtWpNz38gdPuJ3xQFqORzQfgSdAkOjvq2UBBA=="
+  },
+  "verdict": "upheld"
+}

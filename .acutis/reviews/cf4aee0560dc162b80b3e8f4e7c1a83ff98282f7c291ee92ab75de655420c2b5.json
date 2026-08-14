@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "cf4aee0560dc162b80b3e8f4e7c1a83ff98282f7c291ee92ab75de655420c2b5",
+  "reason": "The view takes no user-controlled input into either sink: render() uses a hardcoded template path and redirect() uses the literal 'login' route name, with the only branch condition being request.user.is_authenticated (a boolean, not a tainted value flowing to a sink). There is no source that reaches the HTTPRedirect or SafeOutput sinks, so the empty sources/transforms contract is accurate.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "ezsfxu1f97qJCQyM8QW7obL+X0a7LECSPG/2y2IRhPhmeVPiT7qxeBbhP902KRWIAqztLBUxJEFCWQGHC6lRCA=="
+  },
+  "verdict": "upheld"
+}

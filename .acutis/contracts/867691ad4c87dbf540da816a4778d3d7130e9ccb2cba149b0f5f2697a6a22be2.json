@@ -1,0 +1,73 @@
+{
+  "chunk_hash": "867691ad4c87dbf540da816a4778d3d7130e9ccb2cba149b0f5f2697a6a22be2",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "make_parser"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "parser.setFeature"
+      },
+      {
+        "category": "UnsafeDeserialization",
+        "name": "parseString"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "doc.expandNode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "node.toxml"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "text.find"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "comments.objects.filter"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "comments.objects.filter(id=1).update"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.body.decode"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "request.body.decode",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 270,
+    "path": "introduction/views.py",
+    "start_line": 256
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "MJUavWzXF+D80WjdD0vOaFuEPRlejJ8z0+GD8xlOLoXdPN8wosyZJxqz7qnLaI4R5hdsdrOxOkll4iDULE/mDw=="
+  }
+}

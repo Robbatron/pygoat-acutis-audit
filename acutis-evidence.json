@@ -1,0 +1,2392 @@
+{
+  "artifact": "acutis-audit evidence pack",
+  "tool_version": "0",
+  "bucket_counts": {
+    "verified-safe": 107,
+    "must-fix": 67,
+    "undetermined": 21
+  },
+  "provenance": {
+    "author-declared": 0,
+    "reader-inferred": 195
+  },
+  "signatures": {
+    "verified": 195,
+    "unsigned": 0,
+    "untrusted-key": 0,
+    "invalid": 0
+  },
+  "adversarial_gate": {
+    "upheld": 107,
+    "refuted": 20,
+    "unreviewed": 0,
+    "definition": "certified-safe requires kernel-ALLOW AND adversarial-UPHELD"
+  },
+  "gate_failed": true,
+  "findings": [
+    {
+      "chunk_hash": "029980c622f5ba69b6920672ec4dcf8fce79b6367c6713ef0bd55e3b72fc7353",
+      "location": "introduction/views.py:1179-1205",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'token' reaches HTTPHeader boundary 'response.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "08f69c69a2789da447ddaedfb7fc62519441e578e9d7299f9dcffc458a403e76",
+      "location": "dockerized_labs/insec_des_lab/main.py:22-28",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request.form.get' reaches HTMLOutput boundary 'render_template'"
+      ]
+    },
+    {
+      "chunk_hash": "096c914e40336622289e263b9abfd26f48965cb56ee31cbc1f70070147854e7f",
+      "location": "introduction/views.py:645-673",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info'",
+        "Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.warning'",
+        "Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info'",
+        "Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.error'"
+      ]
+    },
+    {
+      "chunk_hash": "0f621df399354d323f6b7a2b5243b6d670261010601b97602afc825012c214df",
+      "location": "introduction/playground/A9/archive.py:52-56",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+      ]
+    },
+    {
+      "chunk_hash": "12b5a512b31ecad16a339e156540a6dfcaded4b4228a8ad3830eeba8639dc198",
+      "location": "introduction/apis.py:126-138",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-22, CWE-94). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22",
+        "CWE-94"
+      ],
+      "proof_trace": [
+        "Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'",
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'open'",
+        "Tainted data from 'code' reaches CodeEvaluation boundary 'f.write'"
+      ]
+    },
+    {
+      "chunk_hash": "154f45c4fe727cd6714f7dd46afb8aebd3bec21ed1ed3aa3f4c9297cbf718ebc",
+      "location": "introduction/playground/ssrf/main.py:4-12",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22"
+      ],
+      "proof_trace": [
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'open'"
+      ]
+    },
+    {
+      "chunk_hash": "194949f379a0fe8cd79d8e05749d013052a91486451afcb3f1e57fe3b239a65b",
+      "location": "introduction/views.py:855-904",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-117, CWE-89). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-89"
+      ],
+      "proof_trace": [
+        "Tainted data from 'name' reaches LogOutput boundary 'print'",
+        "Tainted data from 'password' reaches LogOutput boundary 'print'",
+        "Tainted data from 'sql_query' reaches LogOutput boundary 'print'",
+        "Tainted data from 'sql_query' reaches SQLQuery boundary 'sql_lab_table.objects.raw'"
+      ]
+    },
+    {
+      "chunk_hash": "1d17b4f366d59cf7c07b9a5365250d39cc923f239a47aa3214d14d8c14bb4eee",
+      "location": "introduction/views.py:493-518",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-113). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie'",
+        "Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "2295db06b8e9e2dc265ee49d997f901c0f45e1705f61a94c9263839451cc2609",
+      "location": "introduction/mitre.py:232-234",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-78). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-78"
+      ],
+      "proof_trace": [
+        "Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen'"
+      ]
+    },
+    {
+      "chunk_hash": "235458145439af3958a3bed814352fe7e5c6179dfbd6d98d796ee947edc02627",
+      "location": "introduction/views.py:193-197",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request' reaches HTMLOutput boundary 'render'"
+      ]
+    },
+    {
+      "chunk_hash": "243c14fce3112e9a5f14cf94d2a6e47d5e63110f18c0118ce3460599e5a1a7e9",
+      "location": "introduction/static/js/a6.js:24-53",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log'",
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "27b0dcfa723bc9a45ac167c0a3fd25048ab572ac82c72181397351ffc14d54ed",
+      "location": "introduction/views.py:205-221",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-502"
+      ],
+      "proof_trace": [
+        "Tainted data from 'token' reaches UnsafeDeserialization boundary 'pickle.loads'"
+      ]
+    },
+    {
+      "chunk_hash": "2acb574fdb9deb5bc0f0ba693532d13da0cbd431f7534171f135239411a3f495",
+      "location": "dockerized_labs/insec_des_lab/main.py:31-48",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-502"
+      ],
+      "proof_trace": [
+        "Tainted data from 'decoded_data' reaches UnsafeDeserialization boundary 'pickle.loads'"
+      ]
+    },
+    {
+      "chunk_hash": "305afb526b328a6fcdcdb8c965d911fc2f20d0eab34cfa64f6bc7c3f9ecd1fca",
+      "location": "introduction/static/js/a7.js:1-27",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data' reaches LogOutput boundary 'console.log'",
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "334d308b77ff10cc59c90201c6ceba5e23c8b3b214d0cc5f2366e4d92c8c2a7f",
+      "location": "dockerized_labs/broken_auth_lab/app.py:79-95",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-601"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'",
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+      ]
+    },
+    {
+      "chunk_hash": "3465b1015ece160ecd9da9b34838ab83d69dd33778702916d015320e61673522",
+      "location": "introduction/static/Lab/xss.js:27-40",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-319, CWE-918). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-918",
+        "CWE-319"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url' reaches OutboundHTTPRequest boundary 'xhr.open'",
+        "Tainted data from 'xml' reaches NetworkTransmission boundary 'xhr.send'"
+      ]
+    },
+    {
+      "chunk_hash": "35edbfc82cfef10d05d22b045a8bde605855b2aaa7b0bb254b623242b40a416b",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:87-109",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "37481807f3b953e2d9bb37d6a4232a4c1db83bb83f016ed7e06291233238b387",
+      "location": "introduction/mitre.py:238-247",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-78, CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-78",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'command' reaches CommandExecution boundary 'command_out'",
+        "Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "3ac6dd37ca7e214dd3c42a88a46a231adda04f3c600c68a3542702061543b209",
+      "location": "introduction/static/Lab/ssrf.js:83-83",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "3de28ed8be5fd9fe02fea36f489e9d4b3eb5701ce1f99fd5654ba597a916b41d",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:69-84",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'UserData.objects.get' reaches LogOutput boundary 'print'"
+      ]
+    },
+    {
+      "chunk_hash": "3ea2c0822e6b91b3cc909a495df9439c4096e8a1348d3a3799365e3cee267d63",
+      "location": "introduction/views.py:1049-1084",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-113, CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'cookie' reaches LogOutput boundary 'print'",
+        "Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "40857163ad2b58c671668ec28e23a0adbe6eef15505e6714e0f22f48478de896",
+      "location": "challenge/views.py:68-83",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-78). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-78"
+      ],
+      "proof_trace": [
+        "Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen'"
+      ]
+    },
+    {
+      "chunk_hash": "4c132e7cd6df5f9086cff2b337016953e82dd474674917d86249673d55e2e86d",
+      "location": "introduction/playground/A9/archive.py:8-33",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches LogOutput boundary 'L.info'"
+      ]
+    },
+    {
+      "chunk_hash": "50258f2e4237e7bb81e3573c068335ffc5ec8557a31e08e34e180bad362bc178",
+      "location": "introduction/views.py:409-413",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request' reaches HTMLOutput boundary 'render'"
+      ]
+    },
+    {
+      "chunk_hash": "55e9c4ce77dbe5774106072fcd6239407cbdc7c1f10a6229c9ce305e0769a52e",
+      "location": "introduction/views.py:956-966",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-918). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-918"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'"
+      ]
+    },
+    {
+      "chunk_hash": "587c7a6cf83db39a987dc60311a74a8e1efba81df28792338e7b06f610d1605e",
+      "location": "introduction/playground/A9/archive.py:46-50",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+      ]
+    },
+    {
+      "chunk_hash": "5af93c7d672f48d85eeb1a431acd5a80f97bd567795dfa7db7c5c1b97486538f",
+      "location": "introduction/views.py:975-1000",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-22, CWE-601). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22",
+        "CWE-601"
+      ],
+      "proof_trace": [
+        "Function 'filter_blog' has no contract clause. Zero Trust: cannot verify safety without explicit contract coverage.",
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'open'",
+        "Tainted data from 'request.POST[\"blog\"]' reaches HTTPRedirect boundary 'redirect'"
+      ]
+    },
+    {
+      "chunk_hash": "5c13fb6a7a1435db159b28ded6c8fcc85e3c6a671a45f690787f159c2253660b",
+      "location": "introduction/static/js/a7.js:19-25",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "5e84b011842703f32f34e4564894642cfb101685a2f2597a86f3c0e35897762a",
+      "location": "introduction/views.py:747-780",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'password' reaches LogOutput boundary 'print'",
+        "Tainted data from 'name' reaches LogOutput boundary 'print'"
+      ]
+    },
+    {
+      "chunk_hash": "609493a9260a0349f58f9e3af2383f22cc6b89339998de76f7ab7617601168b6",
+      "location": "introduction/views.py:1122-1160",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'type' reaches LogOutput boundary 'print'"
+      ]
+    },
+    {
+      "chunk_hash": "63fc8df7281726b0861e31e6cac808a0d06b6f9a0929cd6efc564a674db613f4",
+      "location": "introduction/apis.py:23-54",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-918). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-918"
+      ],
+      "proof_trace": [
+        "Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab'",
+        "Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab'"
+      ]
+    },
+    {
+      "chunk_hash": "6740f909d9826eb9dfd89396819a4f67f249b1ad706a2cf74722166585b32d67",
+      "location": "dockerized_labs/broken_auth_lab/app.py:36-56",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-113, CWE-601). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-601",
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'",
+        "Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie'",
+        "Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie'",
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+      ]
+    },
+    {
+      "chunk_hash": "68b45d713f6ab81405614073949da2a5614657207ffdbc57a7a029be28d39535",
+      "location": "introduction/mitre.py:215-221",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-79, CWE-94). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-94",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'expression' reaches CodeEvaluation boundary 'eval'",
+        "Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "69cba706e8b0b980b047d81af07b73a61e0cada92aad563b5eec6c63c0275ecb",
+      "location": "challenge/management/commands/populate_challenge.py:9-20",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from '\"File not found: {}\".format' reaches LogOutput boundary 'CommandError'"
+      ]
+    },
+    {
+      "chunk_hash": "6c7e35058af8361597ada15e3dd33c9abd79ee950ba3200004249e4faa846fd6",
+      "location": "challenge/views.py:27-64",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-78, CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79",
+        "CWE-78"
+      ],
+      "proof_trace": [
+        "Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse'",
+        "Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen'",
+        "Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "6f6c287ab74b7ee8af80f3263b01dc4509855c2dcdf7f7cf9c157c41d718b334",
+      "location": "introduction/views.py:535-540",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request' reaches HTMLOutput boundary 'render'",
+        "Tainted data from 'request' reaches HTMLOutput boundary 'render'",
+        "Tainted data from 'request.headers.get' reaches HTMLOutput boundary 'render'"
+      ]
+    },
+    {
+      "chunk_hash": "72e99e5b38077d2f90e053dd74628fecc5a08760284bbfd3a0c984a01ff7fe24",
+      "location": "uninstaller.py:73-94",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 7 high-severity findings (CWE-117, CWE-22). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-22"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches LogOutput boundary 'print'",
+        "Tainted data from 'cwd' reaches FileSystemPath boundary 'os.listdir'",
+        "Tainted data from '<expr>' reaches LogOutput boundary 'print'",
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'os.remove'",
+        "Tainted data from '<expr>' reaches LogOutput boundary 'print'",
+        "Tainted data from '<expr>' reaches LogOutput boundary 'print'",
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'rmtree'"
+      ]
+    },
+    {
+      "chunk_hash": "73de727b9753cb6d293e25e708c12a8fe6352f4119a2b70258a50c396c3cf2b0",
+      "location": "introduction/playground/A9/archive.py:58-62",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+      ]
+    },
+    {
+      "chunk_hash": "7a633e79dbf055b6a54bb56198c59fe57b5383a114c40432019879d29c4ccbb9",
+      "location": "introduction/static/js/a6.js:1-22",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "7abb51505cbc7a5ad5be265df5a2e09c6c8431d9fb619d8cf5c583b4ef9dfa31",
+      "location": "introduction/views.py:299-325",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-113, CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-113",
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie'",
+        "Tainted data from 'user_name' reaches LogOutput boundary 'print'",
+        "Tainted data from 'passwd' reaches LogOutput boundary 'print'",
+        "Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "7f6141b6d530e688680730672cd8f0350d84d51e3a5111381803a3efe2e81047",
+      "location": "introduction/views.py:783-820",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'user_agent' reaches LogOutput boundary 'print'"
+      ]
+    },
+    {
+      "chunk_hash": "857da1e75e025b07e6616fdf1d9ec342a4fa60b181000dbb3937101799bed22a",
+      "location": "dockerized_labs/broken_auth_lab/app.py:59-76",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-601"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'",
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+      ]
+    },
+    {
+      "chunk_hash": "867691ad4c87dbf540da816a4778d3d7130e9ccb2cba149b0f5f2697a6a22be2",
+      "location": "introduction/views.py:256-270",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-502"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request.body.decode' reaches UnsafeDeserialization boundary 'parseString'"
+      ]
+    },
+    {
+      "chunk_hash": "884ecd1fc528f3c54ad2fd059c1c456d1d52341ddf5b1d4ffd7ab4cdcfa29292",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:112-132",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'UserData.objects.all' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "8a35269a8452aa33efc691d4ee1f9d973d25f7b3e439ae7e90a67531359270ff",
+      "location": "introduction/mitre.py:155-174",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "8ebdad888b4ec41e48707c96514d744250ec40437e0d824e5ad50454849b686a",
+      "location": "dockerized_labs/broken_auth_lab/app.py:104-120",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-601"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'",
+        "Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+      ]
+    },
+    {
+      "chunk_hash": "930481181ca4b08dccfcdd13de92434b6ef43bbe9991afbed8c91283e597698b",
+      "location": "introduction/playground/A6/soln.py:4-15",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-918). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-918"
+      ],
+      "proof_trace": [
+        "Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'"
+      ]
+    },
+    {
+      "chunk_hash": "a4d76a354f07d9d81ce2a6d85c837aaa7a8479d5493581286e84040150014d10",
+      "location": "introduction/static/js/a6.js:38-51",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "a6d99b359a6a6a9936f674c81fd3444a0ef0d0c46bc1a0db186711d1ef06d3eb",
+      "location": "introduction/views.py:147-189",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-89). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-89"
+      ],
+      "proof_trace": [
+        "Tainted data from 'sql_query' reaches SQLQuery boundary 'login.objects.raw'"
+      ]
+    },
+    {
+      "chunk_hash": "b1662896d61b88966d64559a92d3280cb7e2618850437c34d1df4a7349e5fbc6",
+      "location": "introduction/static/Lab/ssrf.js:58-84",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'result' reaches LogOutput boundary 'console.log'",
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "b1c76198e885cbfb5a763d170a4ac7a33867622e389c5c564fe411108f7a5a88",
+      "location": "introduction/views.py:453-469",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-94). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-94"
+      ],
+      "proof_trace": [
+        "Tainted data from 'val' reaches LogOutput boundary 'print'",
+        "Tainted data from 'val' reaches CodeEvaluation boundary 'eval'"
+      ]
+    },
+    {
+      "chunk_hash": "b37fd74c1f0d339c3549127a79b0fe50f714e85b5702c56a70b27993d57cff1d",
+      "location": "introduction/views.py:240-252",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request' reaches HTMLOutput boundary 'render'",
+        "Tainted data from 'comments.objects.first' reaches HTMLOutput boundary 'render'"
+      ]
+    },
+    {
+      "chunk_hash": "b7643eebf6afabf84674df3ddd64dadc756db8f9e8dc9c38c97ec5cd08d87b8e",
+      "location": "introduction/apis.py:113-123",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'len' reaches LogOutput boundary 'print'",
+        "Tainted data from '<expr>' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "bac38cc9a2717f1e5b832b9995e5466ffb96c3314384383d8a8a258635380922",
+      "location": "introduction/apis.py:61-90",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 6 high-severity findings (CWE-22, CWE-79, CWE-918). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22",
+        "CWE-918",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'",
+        "Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'",
+        "Tainted data from 'log_filename' reaches FileSystemPath boundary 'open'",
+        "Tainted data from 'api_filename' reaches FileSystemPath boundary 'open'",
+        "Tainted data from 'request.POST.get' reaches OutboundHTTPRequest boundary 'requests.request'",
+        "Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+      ]
+    },
+    {
+      "chunk_hash": "bc3efc945836bcea992cccf424fe43313e509b37ab58ec9dd20f4fadc1b2215b",
+      "location": "introduction/views.py:415-450",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-117, CWE-78). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-78"
+      ],
+      "proof_trace": [
+        "Tainted data from 'os' reaches LogOutput boundary 'print'",
+        "Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen'",
+        "Tainted data from 'request.POST.get' reaches LogOutput boundary 'print'"
+      ]
+    },
+    {
+      "chunk_hash": "c0f74d7159677293bb9afdae6a351081992ae7f58466a64a147f798b5132414a",
+      "location": "introduction/static/js/a9.js:34-43",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data.logs' reaches LogOutput boundary 'console.log'",
+        "Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML'"
+      ]
+    },
+    {
+      "chunk_hash": "c14c351bfd07c0c31d6ea1407c944d4fc1d13cac471cdb231a022bd581c52795",
+      "location": "introduction/static/js/a9.js:13-45",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117",
+        "CWE-79"
+      ],
+      "proof_trace": [
+        "Tainted data from 'data.logs' reaches LogOutput boundary 'console.log'",
+        "Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML'",
+        "Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "c66963d81cdc189892c0e193edbbcdee91c2edd8dbef230e09e46f1f1468c7b4",
+      "location": "introduction/static/Lab/ssrf.js:73-82",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'result' reaches LogOutput boundary 'console.log'"
+      ]
+    },
+    {
+      "chunk_hash": "cc3a6b293ee0f37647d90ad4712e9aa1045183adeadfb1b9babc318f1c6f6987",
+      "location": "uninstaller.py:97-136",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22"
+      ],
+      "proof_trace": [
+        "Tainted data from 'os.getcwd' reaches FileSystemPath boundary 'rmtree'"
+      ]
+    },
+    {
+      "chunk_hash": "cddfa29f4a81267fdab39f2e8481daed5407d74e806c29e45f22e06eebb47149",
+      "location": "introduction/views.py:574-605",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 5 high-severity findings (CWE-94). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-94"
+      ],
+      "proof_trace": [
+        "Tainted data from 'function_str' reaches CodeEvaluation boundary 'ImageMath.eval'",
+        "Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'",
+        "Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'",
+        "Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'",
+        "Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'"
+      ]
+    },
+    {
+      "chunk_hash": "ce68bc3c67a28bd57cf48b1df82ca228992c372e5e2be9756cacb2f4d319e66d",
+      "location": "introduction/views.py:1003-1008",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-1336). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-1336"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches TemplateRenderer boundary 'render'"
+      ]
+    },
+    {
+      "chunk_hash": "dac5af7914103b1aecb45518d073a07924f8c26d54c55b3fd1063e838093bc59",
+      "location": "challenge/utility.py:3-10",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-319). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-319"
+      ],
+      "proof_trace": [
+        "Tainted data from '<expr>' reaches NetworkTransmission boundary 's.connect_ex'"
+      ]
+    },
+    {
+      "chunk_hash": "e7cf07935f028c461b8aa6ea664631a111a7660a67e66c5c2a5ebe714a492640",
+      "location": "introduction/views.py:551-569",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-502"
+      ],
+      "proof_trace": [
+        "Tainted data from 'file' reaches UnsafeDeserialization boundary 'yaml.load'"
+      ]
+    },
+    {
+      "chunk_hash": "e82d273b2f8997b55b0ad95875c48c73fc4a8270ca13e2790918105d9488627a",
+      "location": "introduction/views.py:1090-1110",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-113"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request.COOKIES' reaches HTTPHeader boundary 'response.set_cookie'"
+      ]
+    },
+    {
+      "chunk_hash": "f27e78dba591bd86b6c56dc2f3d70cb23ed403654f3bb0f94e3f2245259d9e05",
+      "location": "introduction/playground/A9/api.py:8-33",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'request' reaches LogOutput boundary 'Log'",
+        "Tainted data from 'request.POST['password'], request.POST['username']' reaches LogOutput boundary 'L.info'"
+      ]
+    },
+    {
+      "chunk_hash": "f54187368d5cf7856712fc90c04524c5dd9fc416312812474492378dfece76ef",
+      "location": "introduction/views.py:918-933",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-22"
+      ],
+      "proof_trace": [
+        "Tainted data from 'filename' reaches FileSystemPath boundary 'open'"
+      ]
+    },
+    {
+      "chunk_hash": "f79a8eb6775ab142776f1270d4e1de9ba5dcc56ee597fffbf9880ca096242825",
+      "location": "challenge/management/commands/populate_challenges.py:13-44",
+      "status": "verified",
+      "kernel_decision": "BLOCK_VIOLATION",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked your contract against this code and reported 5 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink.",
+      "cwes": [
+        "CWE-117"
+      ],
+      "proof_trace": [
+        "Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write'",
+        "Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write'",
+        "Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write'",
+        "Tainted data from '<expr>' reaches LogOutput boundary 'self.stdout.write'",
+        "Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write'"
+      ]
+    }
+  ],
+  "uncertified": [
+    {
+      "chunk_hash": "11eeb8c658d5a8cda76f56b989a528525d7e6bdc8f368b00585f171c0004aece",
+      "location": "introduction/playground/A9/archive.py:43-44",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The `request` parameter is a framework request object \u2014 a user-controlled input \u2014 yet the contract declares zero sources, and the code stores it on `self.request`, propagating tainted data beyond the chunk with no declaration. The certification rests on a contract that models nothing, so it cannot establish the code is safe."
+    },
+    {
+      "chunk_hash": "223ed5af78247f22e8f629fbeff78e74eba05f663666dd4e8912d5181ee46968",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:44-66",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: Tainted username (source form.cleaned_data.get, with both declared transforms NoEffect) flows into messages.success, which the contract mislabels SafeOutput: Django messages are later rendered into HTML template output, so the interpolated f-string is an HTML-context sink whose safety depends entirely on template autoescaping outside this chunk and is not established by anything the certification verified. Additionally, the code stores credit card, SSN, and API key material in cleartext via UserData.objects.create, a sensitive-data sink the contract waves through as SafeOutput."
+    },
+    {
+      "chunk_hash": "2a0dd36ac3751898fca6768526d6881b4e55c42e2d6f4dc25821911938b3140f",
+      "location": "challenge/views.py:12-25",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract declares only request.user as a source and omits the `challenge` view parameter, which is user-controlled URL input flowing into Challenge.objects.get(name=challenge); although the ORM parameterizes SQL here, the failure to declare this source means the certification did not actually account for the primary untrusted input, so the certification cannot be convincingly established as correct."
+    },
+    {
+      "chunk_hash": "324efc1167569fc059f76d5a7f6464260e366213152948728c488ee676128367",
+      "location": "dockerized_labs/sensitive_data_exposure/manage.py:7-18",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: sys.argv is an undeclared user-controlled source flowing directly into execute_from_command_line, which the contract mislabels as SafeOutput even though it interprets its input as commands (Django management command dispatch, including arbitrary code paths like shell/dbshell). While this is the conventional trust model for a local manage.py entrypoint, the contract as written does not establish that boundary \u2014 it simply omits the source and mislabels the command-interpreting sink."
+    },
+    {
+      "chunk_hash": "397ceaa5efcdd1cabb55274d587ae3debe837df980f14ab4b8c86b5a75308ce4",
+      "location": "introduction/utility.py:58-59",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract declares zero sources, so the certification is vacuous: `password` is user-controlled input that was never modeled, meaning no flow was actually analyzed. Additionally, labeling hashlib.sha256 as SafeOutput mislabels the operation \u2014 a single unsalted, fast SHA-256 (with the reversed-hexdigest gimmick adding no security) is an inadequate password-hashing construction (CWE-916/CWE-759), so the sink does not neutralize the property that matters for password storage."
+    },
+    {
+      "chunk_hash": "3b4e2f54622aad1b806023eeeaa7c948d69ea4f94200c0c5aabe1c9506eb2186",
+      "location": "introduction/views.py:106-120",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The only 'sanitization' is stripping the literal substrings '<script>' and '</script>' (which the contract itself marks as NoEffect), leaving user-controlled POST 'username' able to inject XSS via alternate vectors (e.g. <img src=x onerror=...>, <svg onload=...>, mixed-case <ScRiPt>, or split tags), and it flows unescaped into render() as TemplateData; since the target is an XSS lab and the template (not shown) plausibly disables Django autoescaping via |safe or autoescape off, the certification of no un-neutralized source-to-sink flow cannot be established."
+    },
+    {
+      "chunk_hash": "3c6874fbc5af0cfb9f47f16fd6fb3e9e3f8566d41d54127d4aef5032b7b3daea",
+      "location": "introduction/views.py:1220-1226",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract blanket-declares `render` as SafeOutput, but render is an HTML-producing sink whose safety depends entirely on the unseen lab2.html template (Django autoescaping is defeated by |safe, autoescape off, or attribute/JS contexts); user-controlled request.GET['username'] flows into it with zero declared transforms, and in a deliberately-vulnerable OWASP lab view this is precisely the reflected-XSS pattern. Safety cannot be established from this chunk, so the SafeOutput labeling is an unverified assumption, not a proof."
+    },
+    {
+      "chunk_hash": "440296bd314c2a64406ce7383124b503155356b8a3e43ded2c4becc22f930c14",
+      "location": "introduction/views.py:93-103",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The user-controlled `q` (request.GET.get) is reflected into the rendered template via `{'query': q}` as arg-2 TemplateData, and no HTML-escaping transform is declared for that flow; the certification's safety rests entirely on Django auto-escaping in an unseen template literally named `xss_lab.html`, which by its very purpose almost certainly disables escaping (e.g. `|safe`/`autoescape off`), so a reflected XSS flow cannot be ruled out \u2014 and the stored `ceo`/`about` DB values raise the same un-neutralized second-order concern."
+    },
+    {
+      "chunk_hash": "4648c7fa03b8d07f8589e4ea017b21edbc7f48f49c961752a4610439ce39c5cc",
+      "location": "introduction/utility.py:9-38",
+      "status": "verified",
+      "kernel_decision": "BLOCK_INCOMPLETE",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Contract coverage incomplete for parsed call sites."
+    },
+    {
+      "chunk_hash": "4869455fd26435640c75c94468371ac01dcfcc7e7a127a56832bbf0b345feec3",
+      "location": "introduction/views.py:636-639",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: render(request, 'Lab/A10/debug.log') treats the client-supplied request as a template-rendering source whose output is returned with Content-Type text/plain; the contract declares zero sources and labels render as SafeOutput, ignoring both the request source and the fact that render interprets its input as a Django template (SSTI/template-injection and sensitive debug-log disclosure), so the un-neutralized flow is not accounted for."
+    },
+    {
+      "chunk_hash": "6bad320c472f442545c46ad0b0f2262a5ef1fcb624df3196d1bc0eb395e3ddb5",
+      "location": "introduction/views.py:342-381",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract omits `request.COOKIES.get('admin')` as a user-controlled source (cookies are client-controlled, and here the cookie value gates admin-level output), and user-controlled `name` from `request.POST` flows into the `render` context as `username`, which is an HTML-output sink whose safety depends on unseen template escaping yet is blanket-labeled SafeOutput with no declared transform \u2014 so a reflected-XSS flow cannot be convincingly ruled out."
+    },
+    {
+      "chunk_hash": "6d6cefe7ed25da42a1a0dce61c0eb6bd0cbd5780073e69742031ab6934ce3522",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:38-42",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract whitewashes random.choices as SafeOutput, but it is Python's non-cryptographic Mersenne Twister PRNG being used to mint an API credential (CWE-330/CWE-338): its output is predictable and recoverable from observed keys, so the security-sensitive operation is mislabeled and the certification of the code as safe does not hold; secrets.token_urlsafe or secrets.choice is required."
+    },
+    {
+      "chunk_hash": "7ce4c147aad2d50b75579c7a68045712d528107c605b3449acb5fb13c45ba7aa",
+      "location": "manage.py:7-17",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The contract declares execute_from_command_line as SafeOutput, but it interprets its argument (sys.argv, an undeclared external input) as a command name and dispatches to arbitrary Django management commands including shell/dbshell/runscript-style code execution \u2014 the certification holds only under an implicit trusted-operator assumption the contract never states, since it declares zero sources and mislabels a command-dispatch sink as safe."
+    },
+    {
+      "chunk_hash": "87ecb111fa9fe1bb125230f4aaf55768dd046891cbef4157badf3ea3095ace9b",
+      "location": "introduction/views.py:87-91",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: render() is declared SafeOutput, but Django's render interprets the template as HTML and the response is fully attacker-influenceable only if the template embeds request data; more importantly the contract declares zero sources while request.user.is_authenticated is a framework request read, so any user-controlled data reaching the xss.html template (the lab's evident purpose) would flow unchecked \u2014 the certification cannot be convincingly established as correct."
+    },
+    {
+      "chunk_hash": "88858eadbd932e252c6f82e2c28194b5fadd89cceb2b36d92a301270719ac554",
+      "location": "introduction/mitre.py:191-210",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The parameters `recipent` and `amount` are user-controlled request inputs (view arguments bound from the URL/request) that the contract fails to declare as sources; `amount` flows unvalidated-for-sign into balance arithmetic and `recipent` flows into an ORM lookup, neither traced through the contract, and the whole state-changing transfer runs on a GET with no CSRF token\u2014so the certification of no un-neutralized user-input flows cannot be established."
+    },
+    {
+      "chunk_hash": "8b5df15e8c43ff98adc2e394c746710962652921100a32f1dca1b58bf97bb60d",
+      "location": "introduction/views.py:122-136",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The re.sub only strips alphanumeric characters, leaving all HTML-significant characters (<, >, /, \", =, special chars) intact, yet the contract labels this transform as 'NoEffect' and the result flows into a TemplateRenderer sink where it is rendered as HTML \u2014 a JSFuck/markup XSS payload survives, so the certification of no un-neutralized flow is wrong."
+    },
+    {
+      "chunk_hash": "9e6eea2fee9bf8541e24b4e81919ce3878e893eb6c6411a88f8415e52dc01dd5",
+      "location": "dockerized_labs/broken_auth_lab/app.py:98-101",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The `token` parameter is user-controlled (a Flask route/query value), yet the contract declares an empty sources list, making the certification vacuous \u2014 no flow into the render_template TemplateData sink was ever analyzed. The membership check against password_reset_tokens is the only real neutralizer, and it is not declared as a transform, so the certification does not rest on it."
+    },
+    {
+      "chunk_hash": "a3806be202ac09519c7713d8e86eae056a4f3c946775c75ed4dc2680f3a62244",
+      "location": "introduction/views.py:279-297",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: obj.userid is an ORM attribute read that flows into both response.set_cookie (an HTTPHeader sink) and render_to_string, yet it is never declared as a source, so that flow was never analyzed and no transform neutralizes it on the cookie/header path; additionally the render_to_string=EscapesHTML claim cannot be established without the auth_success.html template, which in a deliberately-vulnerable 'AUTH Lab' may disable autoescape or mark fields |safe, leaving username/name reflected as XSS."
+    },
+    {
+      "chunk_hash": "b576f4e5d9ee2b6472f87df78eb02db7d32a28803820700e888c89fcbd3019aa",
+      "location": "introduction/views.py:942-953",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The code reads request.META HTTP_X_FORWARDED_FOR (fully client-controlled) but the contract mislabels request.META.get as a SafeOutput sink; more importantly the IP is used in an authorization decision (ip == '127.0.0.1' grants access), and since X-Forwarded-For is attacker-spoofable this is an access-control bypass the certification ignores."
+    },
+    {
+      "chunk_hash": "c1ebca57fe8b2444b3b95fdd7468c9084139f7b05b13cacee0a999b940c2f18c",
+      "location": "challenge/models.py:23-29",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: The hashing transform is trivially bypassable: any user-supplied flag that already starts with the literal string 'hashed_' flows to super().save() completely un-neutralized, so an attacker can persist arbitrary raw content (or spoof a 'hashed' flag) through the declared source\u2192sink path with the transformations list empty. Additionally, self.start_port and self.end_port are user-controlled ORM fields the contract fails to declare as sources, and unsalted single-round SHA-256 does not neutralize the secret-storage property the save sink cares about for a flag value."
+    },
+    {
+      "chunk_hash": "fae2cc51181bb390c5be58a3932cc3c5626d9fcb61a760a955838272850fcec7",
+      "location": "introduction/mitre.py:178-189",
+      "status": "review-refuted",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "adversarial reviewer refuted the certification: jwt.decode is declared as VerifiesSignature, but the code accepts the HS256 hardcoded secret 'csrf_vulneribility' and, more critically, the username from the decoded JWT payload flows unsanitized into render as the template's balance context and into an ORM lookup; furthermore the JWT secret is trivially weak/hardcoded so an attacker can forge tokens, meaning the 'signature verification' transform does not actually neutralize attacker control over username."
+    }
+  ],
+  "certifications": [
+    {
+      "chunk_hash": "008bc8195b431c6c6908d63344632b5268c30a3b1f62df35bb05e1d6713b2c06",
+      "location": "introduction/views.py:688-730",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "02c8cabd5152b150efc51a2a2df60240bc98030ca8ec5760a7b911e13ee439fb",
+      "location": "introduction/views.py:570-571",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "08394574cec3cd1ff0deeccef290943aea832523e77891407cedb22937b4b0ee",
+      "location": "introduction/views.py:1012-1016",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "0961a2d80fa1b54216a13e22e35f466113cf518b77e5e5f39337ff41f559e200",
+      "location": "introduction/views.py:327-331",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "09706095b43b2706f7c238c9655cb4fa86e45ccf7204dd777ac50b6c71308906",
+      "location": "introduction/views.py:739-743",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "09b3684cc74b834430990f8550e06bebc194aea565ccd1a76d522cd7ee16acf0",
+      "location": "introduction/static/Lab/ssrf.js:2-7",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "0a507f73c3d772099695cedd312dec73309b48ef9fc671672786726ee9d3f405",
+      "location": "introduction/views.py:619-634",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "0a674811b5462cfe9bf1d05d51b06adef053fc5cdb41c566866e342d24b0065f",
+      "location": "dockerized_labs/broken_auth_lab/app.py:32-33",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "0c8091f8dbe6c7b34bfdd957b50aca7687cba0220f8075f8f7b1912dcc13afe0",
+      "location": "introduction/mitre.py:70-72",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "17899f78fb78f768457aa14e02a0d1c35a5befe0ed0ca8f5deffaf56efb2a719",
+      "location": "introduction/playground/A9/main.py:9-10",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1802d94af62f858961bac529c2e9d9fafe0f0dacb84b301c50d909c8450fa34c",
+      "location": "introduction/static/js/a9.js:3-6",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1afee85b2a26ca393c13b8ccdf8c264e2e748d953caa6c55eba06b62440c7265",
+      "location": "introduction/static/js/a6.js:15-20",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1d5b5614a3f9580e6518f39765904e92a6352d8c3ba9d2e3b07e2463e32652ac",
+      "location": "introduction/views.py:272-273",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1df603ad629e8a1d987c46ecca9ef1078bf248266176d7d7f7af61b915016ee0",
+      "location": "introduction/mitre.py:225-226",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1e20907ba45ae3580e4e96355cffe2898dc2dadfeda070572cc6dd5146280d0c",
+      "location": "introduction/mitre.py:75-77",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1eadb50564a0654f9eb0bac059744d576098640786328bf25323cce8e1bbad1c",
+      "location": "introduction/mitre.py:90-92",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "1fa873cc1bea6602d93f4e38d4d69fce54ac9b0e42bb2a96dea344729c2e1191",
+      "location": "introduction/views.py:479-486",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "217b9655bf3b917733e376ce5e90cb646f9631161d222ecef21d0304ea092240",
+      "location": "introduction/views.py:276-277",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "22ebe1fc845f19364e0e42b259beb5a5301d8cc6ca3853bfbc3c23f208875218",
+      "location": "introduction/mitre.py:229-230",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "23f9d68175d7c3934a0d5fe9896572e84171def9b7792a00c87a283c6658ef28",
+      "location": "introduction/views.py:386-390",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "2623f951df015c5f05423bd4330d42db2dbc19ab3a45ca63e7204ecd3e12e608",
+      "location": "challenge/views.py:85-87",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "2c381c24a7b1b120a14a422e69127329704d48733d66f621615e95060862f635",
+      "location": "introduction/views.py:489-490",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "2d3ca9bdeab5f13a2026edef3931493c126ea6fcef7d06631495cb75d7c20cf7",
+      "location": "introduction/mitre.py:35-37",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "30797c72ce1af2c172b902678870edc26ee57c8a25cf75177bc891189e3d6043",
+      "location": "introduction/static/Lab/ssrf.js:72-72",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "31ac72a6511bc206d2ce7c7095c2039aa72700e85813a1f69c4655c0fe555e7d",
+      "location": "introduction/mitre.py:85-87",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "326d6a507798614b367b663aa39c21c22a84f5bbfc2c1a50ae7310005b9e2875",
+      "location": "introduction/mitre.py:40-42",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "35c1beaa511a43167c31ef841b505ca56814a21e181c7a500c028e09563d3d5d",
+      "location": "introduction/mitre.py:105-107",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "3a5c2d14966d1355f506948feb2070f666926cca1222ac502b11c005c442ce84",
+      "location": "introduction/utility.py:55-56",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "3bd74b21e129175dfd86ca45a37f3351945ba226d563515cbda1874dfbb49487",
+      "location": "introduction/mitre.py:139-141",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "3d9819785212e7a68a1a6a49737a1ffe5d4d3004b03cde53064c85b1ea826a24",
+      "location": "introduction/models.py:57-58",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "44c6da4df70c054e8a52a5a13fb5bcce2d71a8050453c07d1d14ddd6341b7215",
+      "location": "introduction/views.py:847-851",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "4a1e551f55eb91ebb94431e564fa863dc2de1be148487d1f699288ab3e1d0d8f",
+      "location": "introduction/views.py:614-618",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "4b8965645f4d06561879a3774b6edd3c7528458bce4336048beed340c52e0044",
+      "location": "introduction/mitre.py:115-117",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "4f1b2014899abe5fdafd647cae954bc448ab59a7e4fddfa6e57f2074250ceeaa",
+      "location": "introduction/views.py:529-533",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "500274b31ee15cefedb695990d9296277a9e5eca5393f02de7992e56434fa3c9",
+      "location": "introduction/mitre.py:110-112",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "50aee842c765222de296cb98257bf3e9bf3737b66b0f5c96534046498c3ed98e",
+      "location": "introduction/mitre.py:45-47",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "510c5b2e7e0b368b36fac3901c5f8de85f3429da720e737ac0c69efd917050ab",
+      "location": "introduction/models.py:10-11",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5189dd332c55d1ebd22727c6d0ff93f6569bfbb59f3753b39b5015542fa707e0",
+      "location": "introduction/playground/A9/main.py:15-16",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5269a2792d2a61c36e379c26562df167b97f59b4aa75100488e66baf0ea66dc6",
+      "location": "introduction/views.py:77-81",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "55d367e49c3188c101d9dd6d248737ade79cd06a53320010c8363f2a76fb7f1c",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:12-14",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5a2812a2ed2307899a4d3dc95736db502834956c938771882b33e023f0268532",
+      "location": "introduction/mitre.py:65-67",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5a3c672a757ef44bcd7064cd85bd8c2aa6ccd33902a2083045cef8b1699e288b",
+      "location": "introduction/forms.py:14-19",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5ba92837ef3a29a648e0c1003cc7ce4d3b5f6bb5c746a6048cfeb8e124d2ffce",
+      "location": "introduction/views.py:473-478",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "5ec682a2d6df3190baab79307c97cc31b2f602acef74f7a082e981e6b05e40f9",
+      "location": "introduction/mitre.py:25-27",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "636459acefd8d2c2b294a9094d2fc1a6c4c9040a76d88814eb53129e431f91e9",
+      "location": "introduction/static/js/a9.js:8-11",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "6618cca7642d9a394667e6e5578b6865fbc89c5258551f2cd87017404d79401b",
+      "location": "introduction/views.py:1114-1116",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "665b577aadcedd27bddbc16a7c9a79805e440b2f90ce69ec133e298dec1d542a",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:134-138",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "684e38bcebb6f6fdd0f5684c806b3b27184374b77a9e5eacfc7c7c3c1a3b941c",
+      "location": "introduction/mitre.py:121-123",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "69dd9da92788a5e067a56e48c68d2d8fe8c328bad36c4e630b5b37028283bb60",
+      "location": "uninstaller.py:33-54",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "6a1a0454a489bebe21bd955da7c3a9aeed9ee5862fb931767c682d922534a170",
+      "location": "introduction/views.py:969-973",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "6a361c92ad00efc54e8c24f9f96ccdea489d2f9a28a92878f51c3a17993372e9",
+      "location": "uninstaller.py:13-29",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "6b8ecdb01d3caaf04e8fe11f5c9f4cd3c11544ed0fc3593bc7229984d395fea0",
+      "location": "introduction/mitre.py:127-129",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "7181159327a701df411550cad50211dc11d119ed9c9279eff83c2dae6114360f",
+      "location": "introduction/views.py:1236-1238",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "720ba0d5da0491fe6d2b24835f6eec1ded298840ab2403783bb92070972c9f86",
+      "location": "introduction/mitre.py:145-147",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "75d3fd0af2e828fe148708dc5aa9ab2dfe2d3710644d498b80bbb390d80c8f29",
+      "location": "introduction/models.py:96-97",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "76f3fdadc24aea80a36f821a7805564c12e594d3f9bac3bc26b2e35b2425de99",
+      "location": "introduction/views.py:46-56",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "7e0168cf3a4d724ba68067142a6b09f15a3bac6bf8d143175b591e65a8a92347",
+      "location": "challenge/models.py:19-20",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "7f8cf67fa461732322841558f4e0371a3cb1e46574bf2ea526125d297f70991e",
+      "location": "introduction/views.py:140-145",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "82b614ef28ae3b7c2e5d963fe3373b3ff573a2ac95ebe781eccfb80bd03469bf",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:16-18",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "8375b7e38492b1f3ec309c8e5748229cded631aa08c78b7158db72cc63cb1799",
+      "location": "introduction/utility.py:52-53",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "86e941b05642be4000b7dc331056c1a7ad09b4a710277af30731aa180c8255b9",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:140-142",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "8a82d9d59453f8ea4fab8be27b8f9d8b60e1628518eabef42da8e74acca44e68",
+      "location": "introduction/mitre.py:60-62",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "8d815d517147ad43451369adb0008e73ba05fa71033a2fbc23323c1faec07146",
+      "location": "introduction/mitre.py:95-97",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "9002ac7d0b909fc84bde304073ffe829c3c4cd63822d50606470d10f28df80dd",
+      "location": "dockerized_labs/broken_auth_lab/app.py:28-29",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "90b35a3f9bdc3bde2ab6bb299142572ad32c14452e92cff52925542655eb2a3b",
+      "location": "introduction/views.py:1018-1032",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "91d535a300b083c784a57ff95bd0a7f2feec7c7b769ba255261347f73210226a",
+      "location": "introduction/views.py:837-841",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "96904b91f69bbb4732959fb3236e1b142d7c0d9d071fff870d9e8e413b93a7b7",
+      "location": "introduction/views.py:1230-1231",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "97c488de0994f464024f1ae8241a384a2bd991e840e31979d387e9fd1bac4492",
+      "location": "introduction/views.py:233-237",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "9a24589a2c0e958e5465ea5125196306bb1eeb2a42877c0f6ba63c2e5b034f7b",
+      "location": "introduction/views.py:1214-1216",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "9e0126e44010c9cc83f16358c042ea8e28566f25e254239eb27a254cfee6ac77",
+      "location": "introduction/views.py:682-686",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "9fb3e73a240cac0bcea8af41a1c23a2eff032b82a7580224f608f7696acbb8ac",
+      "location": "introduction/views.py:69-73",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a01bf47cb67c6b70c3bd6dfcdde1f00927086c9bef8e678276f6795a0a4fcf0b",
+      "location": "introduction/models.py:86-87",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a1f1d27a71cd1c94f8ce340d828fbd35fa2fb6d0c7632e18ae9b8fb13eda1d60",
+      "location": "introduction/playground/A9/main.py:12-13",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a231ea769fd65e5616b11dd4b8ff16c775c60ab0deab29ac9641fdf38e64fc1a",
+      "location": "introduction/mitre.py:30-32",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a4b5ce397300718a3edf234b5e07e94227837ea91a9be5e1833dc61d71c0ad0f",
+      "location": "dockerized_labs/insec_des_lab/main.py:13-15",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a6185993e67ce74635c9e4eba525a8d7ee777d293116195da5856e0d43372cfe",
+      "location": "introduction/mitre.py:100-102",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a7b9c905e786b41bfff766a80f251c473fe65d0025985339fd7b4bbc6a04c0a6",
+      "location": "introduction/views.py:523-527",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "a7f1e3ca7eaa33bf92b4e07bca18f8c4984503020f9245fc335e3e10c6d625fc",
+      "location": "uninstaller.py:58-69",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "aa3aa9da699610df1a54ae6e18325484eaca099548f571760fcb2906da314a0d",
+      "location": "introduction/models.py:46-47",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "ad62175300069d1f37ce598c61833d93ca07cf18a97f0ee2e61c7783e7b5d818",
+      "location": "introduction/views.py:397-401",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "b173dabb461a14db890f0cc365e62f0693e7b85b9bff4803ea1ad54d1512f604",
+      "location": "introduction/views.py:1209-1210",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "ba0e53b6ffa07fec61c5f5dcaafd0e0ab8d7eef0a83c5dbd00b536ef33239434",
+      "location": "introduction/views.py:545-549",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "baa786ac5363316adf52d2da2277398f53a703c4a6686711cf4563fb2961fd51",
+      "location": "introduction/views.py:336-340",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "c08deb79fb320ff8ba87c14e566752dc0cbe837a246c956f83965f8d4db1ac06",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py:20-36",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "c1e0783fb3ac0b36fce9e2d8af5721c11efd78ea0ab23f9daaf22c9cd11bd676",
+      "location": "introduction/utility.py:41-50",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "cb78c55565fcb887c61607b3226d017aae539a46be0db653676ddd3e7de5b13c",
+      "location": "dockerized_labs/sensitive_data_exposure/dataexposure/models.py:10-11",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "cf4aee0560dc162b80b3e8f4e7c1a83ff98282f7c291ee92ab75de655420c2b5",
+      "location": "introduction/views.py:912-916",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "d10d2870514156daa8f810b300dfbd39c926f0bfc949d9113c10d7470c925abb",
+      "location": "introduction/views.py:822-835",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "d5057b6fa21993f52c8775fa6ca87f433a7aa2f17a0b4a09790b050ed86fc10a",
+      "location": "introduction/mitre.py:133-135",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "d912f61cd467e2173af04f0deb68865f01da91d8708c895884f87b2f58c95eb2",
+      "location": "introduction/static/Lab/ssrf.js:9-31",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "db6539bfb4d9a1e39400a407a7192e165a9aaa5ae89f471feb4c81c47eec10e1",
+      "location": "introduction/static/Lab/ssrf.js:33-55",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "db9798f05719e1601cdca98d216fcca569d973c7c390db0f0a21fa90578bf038",
+      "location": "introduction/mitre.py:150-152",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "dd630b32715c5b4e1a2040718d008639226d764a4c24cfb1fbad47507d390049",
+      "location": "introduction/mitre.py:50-52",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "ddde378437fd545819ee85c97bb9ada06841d4d2e5667557fa1e926ad9526e76",
+      "location": "introduction/apis.py:94-109",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "de5a3fef28b7e6dc77c043af84ed50c8889a43708966651eff01ad4182d590cb",
+      "location": "challenge/models.py:47-48",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e5797f41aa2bbf97f8be66ba88c90d3d0c4f5e8316450ee3191046417923ca14",
+      "location": "introduction/views.py:1034-1046",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e61b465f7eb4f7628e2c1c8db91407489c40093428367949fac151a870c35cba",
+      "location": "introduction/views.py:76-82",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e66daf95401dfaf2fcfd76727a087045bb341ffb8a2eee9a72dbe658c45c0dce",
+      "location": "introduction/mitre.py:55-57",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e7114b8c6a65795c38329b236a1b31db3db514641c16cff81ec00a8f57159755",
+      "location": "introduction/static/Lab/xss.js:17-25",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e87e2b8828e992a888044d1ca7e4a6529cc2f1b2c27ed38c2b2834f30b02ea03",
+      "location": "introduction/views.py:679-680",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "e8be17f063d48b86bbcd448a4ced347cb4da3a3b33705d185ddb67cb95a63145",
+      "location": "introduction/views.py:935-939",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "eeae9d1425db8b3feed2e59c4e1d784d498e92a7574e3071cb4342189130925c",
+      "location": "introduction/views.py:392-396",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "eee1f876807693f644aa6d1ec412c3821e6981cf782dd29c2a46b008808c7420",
+      "location": "introduction/views.py:609-610",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "efcce2837e353b1ee834388a5d005535a019fb1242ed5a353d65b33bccc44544",
+      "location": "introduction/mitre.py:80-82",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "f1bf011b6f8b266109a70e5607711fd48e4d73c2a88bb4c64bfac580829ce289",
+      "location": "introduction/views.py:226-231",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "f9402ff3130337cef121629a9bfeac6df7938b19810084f6f98873168061beb7",
+      "location": "introduction/views.py:403-404",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    },
+    {
+      "chunk_hash": "fcac6598cba83435c6e7e828ff93ec1a143549f749c12106b6f3e474de912f99",
+      "location": "introduction/models.py:65-66",
+      "status": "verified",
+      "kernel_decision": "ALLOW",
+      "provenance_tier": "reader-inferred",
+      "contract_signature": "verified",
+      "detail": "Acutis checked this snippet against your security contract and found no matching issues for the boundaries you described.",
+      "review_signature": "verified"
+    }
+  ],
+  "control_mappings": [
+    {
+      "control": "NIST SSDF PW.8",
+      "name": "Test executable code to identify vulnerabilities",
+      "satisfied_by": "Per-chunk formal adjudication against stored, signed PCST contracts; verdicts recomputed on every run, never cached."
+    },
+    {
+      "control": "FedRAMP SA-11(8)",
+      "name": "Dynamic analysis",
+      "satisfied_by": "T-RUNTIME transform validation executes declared sanitizers against a lattice-derived attack corpus under an OS sandbox; this is executed-code evidence, not static pattern matching."
+    }
+  ],
+  "disclosures": [
+    "Bucket counts only; no single percent-proven-safe figure exists in this artifact by design.",
+    "certified-safe is conditional on the reviewed, signed contracts and each finding's listed assumptions; it is not an unconditional proof.",
+    "The adversarial reviewer is an LLM; the second certification key is therefore partly non-deterministic, and a chunk it refuses to uphold degrades to uncertified rather than passing."
+  ]
+}

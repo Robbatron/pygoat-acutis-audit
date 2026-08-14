@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "326d6a507798614b367b663aa39c21c22a84f5bbfc2c1a50ae7310005b9e2875",
+  "reason": "The view passes only the framework request object and a hardcoded template name to render(); no request-derived data (params, headers, path) reaches template context or any other sink, so there is no un-neutralized user-controlled flow. The undeclared `request` argument to render() is used solely for context-processor plumbing, not interpreted as markup, path, or code.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "aBimDlXcVCM3mtjSCjwNaj4zcV0uIxUz3guxnQh9zb/vow+9+4EIYcH1cUcTj9cnDMQ95kYuQftzogFCo8lcCg=="
+  },
+  "verdict": "upheld"
+}

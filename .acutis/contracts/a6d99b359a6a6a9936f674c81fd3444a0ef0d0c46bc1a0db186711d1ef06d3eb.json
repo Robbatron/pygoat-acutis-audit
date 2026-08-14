@@ -1,0 +1,56 @@
+{
+  "chunk_hash": "a6d99b359a6a6a9936f674c81fd3444a0ef0d0c46bc1a0db186711d1ef06d3eb",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SQLQuery",
+        "name": "login.objects.raw"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "print"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.POST.get"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.POST.get"
+      },
+      {
+        "kind": "call",
+        "name": "request.POST.get"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 189,
+    "path": "introduction/views.py",
+    "start_line": 147
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "ex3IC9N2LErHHk3CEMA5iS9hrEIzM0rSKmPqcJReDC+Hetn646ghwYDs+rJu0c8OEQlGu/nF/WOzOetwKfKkBw=="
+  }
+}

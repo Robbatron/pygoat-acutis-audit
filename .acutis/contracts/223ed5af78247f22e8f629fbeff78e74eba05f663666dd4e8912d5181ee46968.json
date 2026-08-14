@@ -1,0 +1,69 @@
+{
+  "chunk_hash": "223ed5af78247f22e8f629fbeff78e74eba05f663666dd4e8912d5181ee46968",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "User.objects.create_user"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "UserData.objects.create"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "generate_api_key"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "messages.success"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.POST"
+      },
+      {
+        "kind": "call",
+        "name": "form.cleaned_data.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "UserRegisterForm",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "form.cleaned_data.get",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 66,
+    "path": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py",
+    "start_line": 44
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "KOgqgg/AUq4cHaTCYe+gUD4D6NFGxlZjckUlDJPOrYlrt5enXVSkeAy0gggQE2SZUFyDq9bFxb5p/4v4I9tQDg=="
+  }
+}

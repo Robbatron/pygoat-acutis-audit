@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "e66daf95401dfaf2fcfd76727a087045bb341ffb8a2eee9a72dbe658c45c0dce",
+  "reason": "The view passes no user-controlled data into the template context; render() with a static template path and Django auto-escaping presents no un-neutralized flow. The only defect is a non-security one: non-GET requests return None, causing a 500.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "ZhtwLYrpJnRhHkINOVU3mPeva29mWh7mTZ5A5Z7X0C3AgEuACYvvNLHG+fgLYPfsGEVeC8eSZz+mBwK0hTKaCA=="
+  },
+  "verdict": "upheld"
+}

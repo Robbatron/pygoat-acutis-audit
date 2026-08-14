@@ -1,0 +1,40 @@
+{
+  "chunk_hash": "ce68bc3c67a28bd57cf48b1df82ca228992c372e5e2be9756cacb2f4d319e66d",
+  "contract": {
+    "sinks": [
+      {
+        "arg_roles": {
+          "0": "TemplateData",
+          "1": "TemplateSource",
+          "2": "TemplateData"
+        },
+        "category": "TemplateRenderer",
+        "name": "render"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "HttpResponseBadRequest"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 1008,
+    "path": "introduction/views.py",
+    "start_line": 1003
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "fn1YIHXzke+3MUeCiRh4diBJHZQLc9bUYAH/wSswnLcSBbx4hC/bX7GDhRul3Izr5y/1Q4lh7kadfxo60GkRDg=="
+  }
+}

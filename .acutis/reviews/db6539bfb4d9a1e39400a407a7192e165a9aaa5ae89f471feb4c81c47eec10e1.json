@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "db6539bfb4d9a1e39400a407a7192e165a9aaa5ae89f471feb4c81c47eec10e1",
+  "reason": "The only user-influenced value, checkbox.value, is narrowed via parseInt and used solely in numeric comparisons and a score counter; every sink (alert, classList.add, querySelectorAll, getElementById, style.display) receives only constant literals, so no tainted data reaches any operation that interprets input as HTML, code, URL, or markup.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "5p66jlm3IS4MXTnhm3h2XkZXbldXL5gRUYolz8NsrUl8e8PFom+u+IDvtsLjdKY3epxOZxhJxvGGH9pORG3ZDQ=="
+  },
+  "verdict": "upheld"
+}

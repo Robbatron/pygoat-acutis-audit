@@ -1,0 +1,31 @@
+{
+  "chunk_hash": "4b8965645f4d06561879a3774b6edd3c7528458bce4336048beed340c52e0044",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 117,
+    "path": "introduction/mitre.py",
+    "start_line": 115
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "4P+yfUlkknlO9FL2JMc1vJJz0WsaH1piju0NFn6oMhhJ5eKBJxdM/wtO9n1oYjz/r9kmCJNjWAnqYlzk40NmDg=="
+  }
+}

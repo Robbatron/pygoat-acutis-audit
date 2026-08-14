@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "e87e2b8828e992a888044d1ca7e4a6529cc2f1b2c27ed38c2b2834f30b02ea03",
+  "reason": "The function takes no parameters and reads no external state a client can influence; its only data are hardcoded string constants fed through random.choices and ''.join, so there is no source-to-sink taint flow to neutralize. Note (out of taint scope): using the non-cryptographic random module for what appears to be a ticket identifier is predictable (CWE-338) \u2014 secrets.choice would be preferable \u2014 but this does not refute the flow certification.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "wZQAeLga7P+wx57f3FB4kqmTSFfvZ/c1uP8pnVhC1ok4mPLT2av+emQ/+RuavXEvW43zJrFBnTADZCpRhLVHDA=="
+  },
+  "verdict": "upheld"
+}

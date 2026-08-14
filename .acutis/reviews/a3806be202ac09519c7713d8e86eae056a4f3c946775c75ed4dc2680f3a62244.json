@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "a3806be202ac09519c7713d8e86eae056a4f3c946775c75ed4dc2680f3a62244",
+  "reason": "obj.userid is an ORM attribute read that flows into both response.set_cookie (an HTTPHeader sink) and render_to_string, yet it is never declared as a source, so that flow was never analyzed and no transform neutralizes it on the cookie/header path; additionally the render_to_string=EscapesHTML claim cannot be established without the auth_success.html template, which in a deliberately-vulnerable 'AUTH Lab' may disable autoescape or mark fields |safe, leaving username/name reflected as XSS.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "riPIdyouRF+EEBqve8PYUzX1TsX4kMyni+LtocXYgh0yhmeRwV5EQ/eLQQr1pCJZ+kRac/Bpl6+Orgsa1V6kAg=="
+  },
+  "verdict": "refuted"
+}

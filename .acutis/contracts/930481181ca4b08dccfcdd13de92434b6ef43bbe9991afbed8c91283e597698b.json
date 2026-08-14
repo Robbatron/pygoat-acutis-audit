@@ -1,0 +1,53 @@
+{
+  "chunk_hash": "930481181ca4b08dccfcdd13de92434b6ef43bbe9991afbed8c91283e597698b",
+  "contract": {
+    "sinks": [
+      {
+        "category": "OutboundHTTPRequest",
+        "name": "requests.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "response.json"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "response.raise_for_status"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "vulns.append"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "response.json"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "i.split",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 15,
+    "path": "introduction/playground/A6/soln.py",
+    "start_line": 4
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "OcUOG0qwXon4s3UzrAWt94HiM/SrdlYdgV+ExdlBdBu8HTObWz9FpXEoN8wJ1YNPA9tq7LiK7kAVcnbyh/1OCg=="
+  }
+}

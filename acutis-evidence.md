@@ -1,0 +1,222 @@
+# Acutis Audit Evidence Pack
+
+## Verdict buckets
+- proven-violation (must-fix): 67
+- certified-safe: 107
+- uncertified (undetermined): 21
+
+## Adversarial gate
+- upheld certifications: 107
+- refuted: 20
+- unreviewed kernel-ALLOWs: 0
+- definition: certified-safe requires kernel-ALLOW AND adversarial-UPHELD
+
+## Signatures
+- verified: 195
+- CI gate failed: True
+
+## Findings (proved un-neutralized flows)
+- introduction/views.py:1179-1205 [CWE-113]
+  - Tainted data from 'token' reaches HTTPHeader boundary 'response.set_cookie'
+- dockerized_labs/insec_des_lab/main.py:22-28 [CWE-79]
+  - Tainted data from 'request.form.get' reaches HTMLOutput boundary 'render_template'
+- introduction/views.py:645-673 [CWE-117]
+  - Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info'
+  - Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.warning'
+  - Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info'
+  - Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.error'
+- introduction/playground/A9/archive.py:52-56 [CWE-117]
+  - Tainted data from '<expr>' reaches LogOutput boundary 'f.write'
+- introduction/apis.py:126-138 [CWE-22, CWE-94]
+  - Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'open'
+  - Tainted data from 'code' reaches CodeEvaluation boundary 'f.write'
+- introduction/playground/ssrf/main.py:4-12 [CWE-22]
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'open'
+- introduction/views.py:855-904 [CWE-117, CWE-89]
+  - Tainted data from 'name' reaches LogOutput boundary 'print'
+  - Tainted data from 'password' reaches LogOutput boundary 'print'
+  - Tainted data from 'sql_query' reaches LogOutput boundary 'print'
+  - Tainted data from 'sql_query' reaches SQLQuery boundary 'sql_lab_table.objects.raw'
+- introduction/views.py:493-518 [CWE-113]
+  - Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie'
+  - Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie'
+- introduction/mitre.py:232-234 [CWE-78]
+  - Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen'
+- introduction/views.py:193-197 [CWE-79]
+  - Tainted data from 'request' reaches HTMLOutput boundary 'render'
+- introduction/static/js/a6.js:24-53 [CWE-117]
+  - Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log'
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- introduction/views.py:205-221 [CWE-502]
+  - Tainted data from 'token' reaches UnsafeDeserialization boundary 'pickle.loads'
+- dockerized_labs/insec_des_lab/main.py:31-48 [CWE-502]
+  - Tainted data from 'decoded_data' reaches UnsafeDeserialization boundary 'pickle.loads'
+- introduction/static/js/a7.js:1-27 [CWE-117]
+  - Tainted data from 'data' reaches LogOutput boundary 'console.log'
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- dockerized_labs/broken_auth_lab/app.py:79-95 [CWE-601]
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+- introduction/static/Lab/xss.js:27-40 [CWE-918, CWE-319]
+  - Tainted data from 'url' reaches OutboundHTTPRequest boundary 'xhr.open'
+  - Tainted data from 'xml' reaches NetworkTransmission boundary 'xhr.send'
+- dockerized_labs/sensitive_data_exposure/dataexposure/views.py:87-109 [CWE-79]
+  - Tainted data from 'data' reaches JSONOutput boundary 'JsonResponse'
+- introduction/mitre.py:238-247 [CWE-78, CWE-79]
+  - Tainted data from 'command' reaches CommandExecution boundary 'command_out'
+  - Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'
+- introduction/static/Lab/ssrf.js:83-83 [CWE-117]
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- dockerized_labs/sensitive_data_exposure/dataexposure/views.py:69-84 [CWE-117]
+  - Tainted data from 'UserData.objects.get' reaches LogOutput boundary 'print'
+- introduction/views.py:1049-1084 [CWE-117, CWE-113]
+  - Tainted data from 'cookie' reaches LogOutput boundary 'print'
+  - Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'
+- challenge/views.py:68-83 [CWE-78]
+  - Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen'
+- introduction/playground/A9/archive.py:8-33 [CWE-117]
+  - Tainted data from '<expr>' reaches LogOutput boundary 'L.info'
+- introduction/views.py:409-413 [CWE-79]
+  - Tainted data from 'request' reaches HTMLOutput boundary 'render'
+- introduction/views.py:956-966 [CWE-918]
+  - Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'
+- introduction/playground/A9/archive.py:46-50 [CWE-117]
+  - Tainted data from '<expr>' reaches LogOutput boundary 'f.write'
+- introduction/views.py:975-1000 [CWE-22, CWE-601]
+  - Function 'filter_blog' has no contract clause. Zero Trust: cannot verify safety without explicit contract coverage.
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'open'
+  - Tainted data from 'request.POST["blog"]' reaches HTTPRedirect boundary 'redirect'
+- introduction/static/js/a7.js:19-25 [CWE-117]
+  - Tainted data from 'data' reaches LogOutput boundary 'console.log'
+- introduction/views.py:747-780 [CWE-117]
+  - Tainted data from 'password' reaches LogOutput boundary 'print'
+  - Tainted data from 'name' reaches LogOutput boundary 'print'
+- introduction/views.py:1122-1160 [CWE-117]
+  - Tainted data from 'type' reaches LogOutput boundary 'print'
+- introduction/apis.py:23-54 [CWE-918]
+  - Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab'
+  - Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab'
+- dockerized_labs/broken_auth_lab/app.py:36-56 [CWE-601, CWE-113]
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+  - Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie'
+  - Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie'
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+- introduction/mitre.py:215-221 [CWE-94, CWE-79]
+  - Tainted data from 'expression' reaches CodeEvaluation boundary 'eval'
+  - Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'
+- challenge/management/commands/populate_challenge.py:9-20 [CWE-117]
+  - Tainted data from '"File not found: {}".format' reaches LogOutput boundary 'CommandError'
+- challenge/views.py:27-64 [CWE-79, CWE-78]
+  - Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse'
+  - Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen'
+  - Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse'
+- introduction/views.py:535-540 [CWE-79]
+  - Tainted data from 'request' reaches HTMLOutput boundary 'render'
+  - Tainted data from 'request' reaches HTMLOutput boundary 'render'
+  - Tainted data from 'request.headers.get' reaches HTMLOutput boundary 'render'
+- uninstaller.py:73-94 [CWE-117, CWE-22]
+  - Tainted data from '<expr>' reaches LogOutput boundary 'print'
+  - Tainted data from 'cwd' reaches FileSystemPath boundary 'os.listdir'
+  - Tainted data from '<expr>' reaches LogOutput boundary 'print'
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'os.remove'
+  - Tainted data from '<expr>' reaches LogOutput boundary 'print'
+  - Tainted data from '<expr>' reaches LogOutput boundary 'print'
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'rmtree'
+- introduction/playground/A9/archive.py:58-62 [CWE-117]
+  - Tainted data from '<expr>' reaches LogOutput boundary 'f.write'
+- introduction/static/js/a6.js:1-22 [CWE-117]
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- introduction/views.py:299-325 [CWE-113, CWE-117]
+  - Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie'
+  - Tainted data from 'user_name' reaches LogOutput boundary 'print'
+  - Tainted data from 'passwd' reaches LogOutput boundary 'print'
+  - Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie'
+- introduction/views.py:783-820 [CWE-117]
+  - Tainted data from 'user_agent' reaches LogOutput boundary 'print'
+- dockerized_labs/broken_auth_lab/app.py:59-76 [CWE-601]
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+- introduction/views.py:256-270 [CWE-502]
+  - Tainted data from 'request.body.decode' reaches UnsafeDeserialization boundary 'parseString'
+- dockerized_labs/sensitive_data_exposure/dataexposure/views.py:112-132 [CWE-79]
+  - Tainted data from 'UserData.objects.all' reaches JSONOutput boundary 'JsonResponse'
+- introduction/mitre.py:155-174 [CWE-113]
+  - Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'
+- dockerized_labs/broken_auth_lab/app.py:104-120 [CWE-601]
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+  - Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'
+- introduction/playground/A6/soln.py:4-15 [CWE-918]
+  - Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'
+- introduction/static/js/a6.js:38-51 [CWE-117]
+  - Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log'
+- introduction/views.py:147-189 [CWE-89]
+  - Tainted data from 'sql_query' reaches SQLQuery boundary 'login.objects.raw'
+- introduction/static/Lab/ssrf.js:58-84 [CWE-117]
+  - Tainted data from 'result' reaches LogOutput boundary 'console.log'
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- introduction/views.py:453-469 [CWE-117, CWE-94]
+  - Tainted data from 'val' reaches LogOutput boundary 'print'
+  - Tainted data from 'val' reaches CodeEvaluation boundary 'eval'
+- introduction/views.py:240-252 [CWE-79]
+  - Tainted data from 'request' reaches HTMLOutput boundary 'render'
+  - Tainted data from 'comments.objects.first' reaches HTMLOutput boundary 'render'
+- introduction/apis.py:113-123 [CWE-117, CWE-79]
+  - Tainted data from 'len' reaches LogOutput boundary 'print'
+  - Tainted data from '<expr>' reaches JSONOutput boundary 'JsonResponse'
+- introduction/apis.py:61-90 [CWE-22, CWE-918, CWE-79]
+  - Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'
+  - Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join'
+  - Tainted data from 'log_filename' reaches FileSystemPath boundary 'open'
+  - Tainted data from 'api_filename' reaches FileSystemPath boundary 'open'
+  - Tainted data from 'request.POST.get' reaches OutboundHTTPRequest boundary 'requests.request'
+  - Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'
+- introduction/views.py:415-450 [CWE-117, CWE-78]
+  - Tainted data from 'os' reaches LogOutput boundary 'print'
+  - Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen'
+  - Tainted data from 'request.POST.get' reaches LogOutput boundary 'print'
+- introduction/static/js/a9.js:34-43 [CWE-117, CWE-79]
+  - Tainted data from 'data.logs' reaches LogOutput boundary 'console.log'
+  - Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML'
+- introduction/static/js/a9.js:13-45 [CWE-117, CWE-79]
+  - Tainted data from 'data.logs' reaches LogOutput boundary 'console.log'
+  - Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML'
+  - Tainted data from 'error' reaches LogOutput boundary 'console.log'
+- introduction/static/Lab/ssrf.js:73-82 [CWE-117]
+  - Tainted data from 'result' reaches LogOutput boundary 'console.log'
+- uninstaller.py:97-136 [CWE-22]
+  - Tainted data from 'os.getcwd' reaches FileSystemPath boundary 'rmtree'
+- introduction/views.py:574-605 [CWE-94]
+  - Tainted data from 'function_str' reaches CodeEvaluation boundary 'ImageMath.eval'
+  - Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'
+  - Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'
+  - Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'
+  - Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'
+- introduction/views.py:1003-1008 [CWE-1336]
+  - Tainted data from '<expr>' reaches TemplateRenderer boundary 'render'
+- challenge/utility.py:3-10 [CWE-319]
+  - Tainted data from '<expr>' reaches NetworkTransmission boundary 's.connect_ex'
+- introduction/views.py:551-569 [CWE-502]
+  - Tainted data from 'file' reaches UnsafeDeserialization boundary 'yaml.load'
+- introduction/views.py:1090-1110 [CWE-113]
+  - Tainted data from 'request.COOKIES' reaches HTTPHeader boundary 'response.set_cookie'
+- introduction/playground/A9/api.py:8-33 [CWE-117]
+  - Tainted data from 'request' reaches LogOutput boundary 'Log'
+  - Tainted data from 'request.POST['password'], request.POST['username']' reaches LogOutput boundary 'L.info'
+- introduction/views.py:918-933 [CWE-22]
+  - Tainted data from 'filename' reaches FileSystemPath boundary 'open'
+- challenge/management/commands/populate_challenges.py:13-44 [CWE-117]
+  - Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write'
+  - Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write'
+  - Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write'
+  - Tainted data from '<expr>' reaches LogOutput boundary 'self.stdout.write'
+  - Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write'
+
+## Control mappings
+- NIST SSDF PW.8 (Test executable code to identify vulnerabilities): Per-chunk formal adjudication against stored, signed PCST contracts; verdicts recomputed on every run, never cached.
+- FedRAMP SA-11(8) (Dynamic analysis): T-RUNTIME transform validation executes declared sanitizers against a lattice-derived attack corpus under an OS sandbox; this is executed-code evidence, not static pattern matching.
+
+## Disclosures
+- Bucket counts only; no single percent-proven-safe figure exists in this artifact by design.
+- certified-safe is conditional on the reviewed, signed contracts and each finding's listed assumptions; it is not an unconditional proof.
+- The adversarial reviewer is an LLM; the second certification key is therefore partly non-deterministic, and a chunk it refuses to uphold degrades to uncertified rather than passing.

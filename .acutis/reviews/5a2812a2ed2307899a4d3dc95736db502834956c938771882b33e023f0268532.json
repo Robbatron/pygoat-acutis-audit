@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "5a2812a2ed2307899a4d3dc95736db502834956c938771882b33e023f0268532",
+  "reason": "The view passes no user-controlled data anywhere: the template name is a hardcoded literal, no context dict is supplied to render, and no attribute of the request object other than the method check is read, so there is no source-to-sink flow to neutralize.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "h3iSx03jhORzyfZtQnGDLeRwWYs3JRwQZ9tOAg0bpHDy1PX+hQx0Ma5tHZTJ9fDXdkHkhONdWz/CzT86WC3VDg=="
+  },
+  "verdict": "upheld"
+}

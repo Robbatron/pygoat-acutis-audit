@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "17899f78fb78f768457aa14e02a0d1c35a5befe0ed0ca8f5deffaf56efb2a719",
+  "reason": "The method body is a single `pass` \u2014 msg is never read, stored, or passed anywhere, so there are no sources, sinks, or flows to declare, and the empty contract accurately reflects the code.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "9o/o1czFmzCCsHpDnVW7l5Xgcap/iCMh8BGAfUkQKsl7yzjyazVh7s3pAv3JIQE/W280zj/jMJeoXDoq86m4Dg=="
+  },
+  "verdict": "upheld"
+}

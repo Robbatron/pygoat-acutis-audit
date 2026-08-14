@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "de5a3fef28b7e6dc77c043af84ed50c8889a43708966651eff01ad4182d590cb",
+  "reason": "The chunk only formats two ORM fields into a plain Python string via an f-string and returns it; no HTML, SQL, command, path, URL, code, or markup interpretation occurs within this code, so there is no sink for the tainted fields to reach. Any rendering of the __str__ result (e.g., in Django admin templates) happens outside this chunk and is the caller's boundary.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "M0UY+owFA/aMLJPixWxs2l6rRWydkMawgbCodNfwV8o4lUKLARdu8vD5dDshgVTfUHde25cCrH5pCRc2qdHADw=="
+  },
+  "verdict": "upheld"
+}

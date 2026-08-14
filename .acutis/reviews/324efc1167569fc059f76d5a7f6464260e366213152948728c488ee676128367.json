@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "324efc1167569fc059f76d5a7f6464260e366213152948728c488ee676128367",
+  "reason": "sys.argv is an undeclared user-controlled source flowing directly into execute_from_command_line, which the contract mislabels as SafeOutput even though it interprets its input as commands (Django management command dispatch, including arbitrary code paths like shell/dbshell). While this is the conventional trust model for a local manage.py entrypoint, the contract as written does not establish that boundary \u2014 it simply omits the source and mislabels the command-interpreting sink.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "+fF+TeC5Ffw1C9TbPRsZRIbq2UteigKecI0/mqzf5HAxtn+u7Vv5mjEud5OySlJWLdBwb1Jm0fPltPWjT9kcDw=="
+  },
+  "verdict": "refuted"
+}

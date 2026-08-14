@@ -1,0 +1,73 @@
+{
+  "chunk_hash": "6740f909d9826eb9dfd89396819a4f67f249b1ad706a2cf74722166585b32d67",
+  "contract": {
+    "sinks": [
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "HTTPHeader",
+        "name": "response.set_cookie"
+      },
+      {
+        "category": "HTMLOutput",
+        "name": "flash"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "url_for"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.now"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.form.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "request.form.get",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "f\"{username}:{datetime.now()}\".encode",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "base64.b64encode",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "base64.b64encode(f\"{username}:{datetime.now()}\".encode()).decode",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "make_response",
+        "transformation_effect": "PreservesProperties"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 56,
+    "path": "dockerized_labs/broken_auth_lab/app.py",
+    "start_line": 36
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "cy0b2HQdKgLKCmZG7SBuBamuJkgC4n54ULQEdhMs0ethlQtvOzuha3aE7sUwjkZztPsYpLhFg+3DE8eqr0pdBg=="
+  }
+}

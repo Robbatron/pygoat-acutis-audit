@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "684e38bcebb6f6fdd0f5684c806b3b27184374b77a9e5eacfc7c7c3c1a3b941c",
+  "reason": "The view passes only a hardcoded template name and no context data to render; no user-controlled input (request parameters, headers, etc.) is read or flows into any sink, so there is no taint path to refute. The undeclared non-GET fallthrough returns None, which is a functional bug but not an input-to-sink flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "OW2WxOwnNeC8NBzcQANEkkPvG/gb34KtcXrZOYTjzNoxOMPqHQgtmJDktSym7zsCAEZGg6L/NeSCRtL5ACRSDw=="
+  },
+  "verdict": "upheld"
+}

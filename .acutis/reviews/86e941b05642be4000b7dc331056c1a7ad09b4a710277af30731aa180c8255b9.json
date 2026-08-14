@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "86e941b05642be4000b7dc331056c1a7ad09b4a710277af30731aa180c8255b9",
+  "reason": "The view passes only a hardcoded template name to render with no context dictionary, so no user-controlled data (including the request object) flows into any interpreted output; render with a static template and no user-supplied context is genuinely safe here.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "nicTj+0u968BgXlL9LhMufpJm54uQCRYULJalG1leobBFCHVNOQA3FpYXxtZzzK6BaLroO8d9/5tHaYrMgrpCQ=="
+  },
+  "verdict": "upheld"
+}

@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "7e0168cf3a4d724ba68067142a6b09f15a3bac6bf8d143175b591e65a8a92347",
+  "reason": "The chunk only returns self.name from __str__ with no dangerous operation \u2014 no HTML/SQL/command/path/URL/code sink exists in this code, so there is no flow for an undeclared source to reach. The empty contract is consistent with the code as given.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "8EfhKuqyM7oZXtTYdYE0KAoklc9s+mWtaEgoXYVDCM6OwnZQ5tlagXifMRERXnqSxVuxHy19DL0/ol4Z+3UeAg=="
+  },
+  "verdict": "upheld"
+}

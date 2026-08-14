@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "500274b31ee15cefedb695990d9296277a9e5eca5393f02de7992e56434fa3c9",
+  "reason": "The view passes no request-derived data to render \u2014 it renders a fixed template name with no context, so there is no flow from user-controlled input to any sink; the only unlisted read is request.method, which feeds a branch condition, not a dangerous operation. (Non-GET requests return None, a 500-level bug but not an injection flaw.)",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "SvVWcET8vD+pZUH8t8ZdeZCIuuYEjmTmi8ym9w/TbO/OZcWLkSUb+Vt0YXI9ZYG6rnWEkeknvMIYbTejYP+1DQ=="
+  },
+  "verdict": "upheld"
+}

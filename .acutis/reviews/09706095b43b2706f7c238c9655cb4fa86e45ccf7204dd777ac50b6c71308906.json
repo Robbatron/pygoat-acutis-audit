@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "09706095b43b2706f7c238c9655cb4fa86e45ccf7204dd777ac50b6c71308906",
+  "reason": "Both sink arguments are hard-coded literals: redirect receives the constant 'login' and render receives a constant template path with no context dict, so no request-derived data reaches either sink. The undeclared request object is only consulted for the boolean is_authenticated check, which creates no taint flow to neutralize.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "fFNm9SGzk4SuyrrSuKrobGoKVAcv34RK4O6I5v0JLEmuTRYCTVjGP8nlgLKWlhW2eJ9Qq3Svlofu1NxYIOFTCw=="
+  },
+  "verdict": "upheld"
+}

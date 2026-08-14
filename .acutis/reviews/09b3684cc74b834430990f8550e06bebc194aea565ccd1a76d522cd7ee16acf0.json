@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "09b3684cc74b834430990f8550e06bebc194aea565ccd1a76d522cd7ee16acf0",
+  "reason": "The function takes no arguments and reads no user-controlled input; all getElementById calls use hardcoded string literals and only set static style.display values, so there is no flow from any source to any sink.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "ApbmFqWVfsZjH2+IUtOecH1iXLjEw5r5K3cdoCGYyx7d4zd11uss5T9vdOAh9aJmkw78HOiiFOxdQ986vEBFCg=="
+  },
+  "verdict": "upheld"
+}

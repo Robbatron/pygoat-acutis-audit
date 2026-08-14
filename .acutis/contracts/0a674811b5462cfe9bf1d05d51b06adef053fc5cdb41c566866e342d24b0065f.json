@@ -1,0 +1,34 @@
+{
+  "chunk_hash": "0a674811b5462cfe9bf1d05d51b06adef053fc5cdb41c566866e342d24b0065f",
+  "contract": {
+    "sinks": [
+      {
+        "arg_roles": {
+          "0": "TemplateSource"
+        },
+        "category": "TemplateRenderer",
+        "name": "render_template"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 33,
+    "path": "dockerized_labs/broken_auth_lab/app.py",
+    "start_line": 32
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "QS2t32sE1lLfyyMjZ2Mf1/en8QBnBUHF9ur1uE67opOQCWBXs6pa9YxA/WbnAyzALhziio3fAl/ydayF7wmQCA=="
+  }
+}

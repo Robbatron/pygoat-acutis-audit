@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "02c8cabd5152b150efc51a2a2df60240bc98030ca8ec5760a7b911e13ee439fb",
+  "reason": "The only values reaching render are a hardcoded template path and a constant context string ('pyyaml v5.1'); the request object is passed only as the framework's request parameter, not into interpreted content, and Django's render autoescapes context variables, so the undeclared request source has no flow to any dangerous interpretation.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "2dQhxCo8JY8oXY1eSGgJMeXiD55hobGrFc9eWuer529/7Ye+/DxftUAqd8yvb9Xq179qpsDgD/X+fnD6G/uyDg=="
+  },
+  "verdict": "upheld"
+}

@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "1802d94af62f858961bac529c2e9d9fafe0f0dacb84b301c50d909c8450fa34c",
+  "reason": "The function only toggles style.display of two hardcoded element IDs using constant string values; there are no user-controlled inputs, no data flows, and no operation that interprets input as HTML, code, URL, or markup, so the certification stands.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "IGldKVEG9JPSz+c6zM1oQKN4bxUTfj+f6os5uOsMz0DAqh3cgDAhsZSHKUCzNZQwON3vJRWtW5rDsuU877ZUDQ=="
+  },
+  "verdict": "upheld"
+}

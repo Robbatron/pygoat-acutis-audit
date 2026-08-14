@@ -1,0 +1,59 @@
+{
+  "chunk_hash": "c1e0783fb3ac0b36fce9e2d8af5721c11efd78ea0ab23f9daaf22c9cd11bd676",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "code.split"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "len"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "list"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "map"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "params.append"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "range"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "x.strip"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "x.strip().split"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 50,
+    "path": "introduction/utility.py",
+    "start_line": 41
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "M+6iSchn4ORbOINYN8jfKHT6rqiaUNbkzEF+mUrtdFSLvSKBE15yRe+ZB2QB33yxLZF0kmf0C4r32bQOc0+mAA=="
+  }
+}

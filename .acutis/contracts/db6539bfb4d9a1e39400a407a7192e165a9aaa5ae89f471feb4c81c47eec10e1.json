@@ -1,0 +1,57 @@
+{
+  "chunk_hash": "db6539bfb4d9a1e39400a407a7192e165a9aaa5ae89f471feb4c81c47eec10e1",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "alert"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "arr.push"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.classList.add"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.getElementById"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.querySelectorAll"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "checkbox.value"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "parseInt",
+        "transformation_effect": "NarrowsToNumber"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "javascript",
+  "location": {
+    "end_line": 55,
+    "path": "introduction/static/Lab/ssrf.js",
+    "start_line": 33
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Z/gLtQcbGzP6yc+aSlaMzjG+GboV5zWdRMW9lYl0lgmXX3vFnMkooQtl3j+enO5ov2yuJ6ubjZ7FLn5IAzrbDw=="
+  }
+}

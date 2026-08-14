@@ -1,0 +1,80 @@
+{
+  "chunk_hash": "029980c622f5ba69b6920672ec4dcf8fce79b6367c6713ef0bd55e3b72fc7353",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "AF_session_id.objects.create"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "AF_session_id.objects.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "hashlib.sha256"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "hashlib.sha256(password.encode()).hexdigest"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "password.encode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "HTTPHeader",
+        "name": "response.set_cookie"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "session_data.save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "str"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "uuid.uuid4"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.COOKIES[\"session_id\"]"
+      },
+      {
+        "kind": "param",
+        "name": "request.POST[\"username\"]"
+      },
+      {
+        "kind": "param",
+        "name": "request.POST[\"password\"]"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 1205,
+    "path": "introduction/views.py",
+    "start_line": 1179
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "yLGvIiTW/0yjGaMzIsvDbVycatjNjdccMLfJX6tDbnD2Efe/CHgmYiS09so1E/iB1SiXlszDtozx1Q3DozgsAg=="
+  }
+}

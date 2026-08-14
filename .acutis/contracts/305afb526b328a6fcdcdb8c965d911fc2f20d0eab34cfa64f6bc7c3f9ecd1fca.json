@@ -1,0 +1,77 @@
+{
+  "chunk_hash": "305afb526b328a6fcdcdb8c965d911fc2f20d0eab34cfa64f6bc7c3f9ecd1fca",
+  "contract": {
+    "sinks": [
+      {
+        "category": "OutboundHTTPRequest",
+        "name": "fetch"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "formdata.append"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "JSON.parse"
+      },
+      {
+        "category": "LogOutput",
+        "name": "console.log"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "innerText"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "fetch.then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then.catch"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "response.text"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "document.getElementById"
+      },
+      {
+        "kind": "call",
+        "name": "response.text"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "document.getElementById",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "javascript",
+  "location": {
+    "end_line": 27,
+    "path": "introduction/static/js/a7.js",
+    "start_line": 1
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Vcs4jt5L8lAtzl/Gh/uAt+1UL+LdkXbJ6Y5Sq+a34dr7hsFX4CyuqLUdQ+mJANVCg7W8sjbJlCPLvCrnevs3CA=="
+  }
+}

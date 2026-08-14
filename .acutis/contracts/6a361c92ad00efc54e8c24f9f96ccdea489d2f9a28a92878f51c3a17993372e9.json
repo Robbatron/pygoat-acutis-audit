@@ -1,0 +1,35 @@
+{
+  "chunk_hash": "6a361c92ad00efc54e8c24f9f96ccdea489d2f9a28a92878f51c3a17993372e9",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "ctypes.windll.shell32.IsUserAnAdmin"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "os.getuid"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 29,
+    "path": "uninstaller.py",
+    "start_line": 13
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "OMjheCMtUYrjOVPERUdkAXkSpWj9JXr0FrvzozE47JcnBQy9iKSKWFCGFixDLoYARx6xlUj9sKIFKyXrhM6nAg=="
+  }
+}

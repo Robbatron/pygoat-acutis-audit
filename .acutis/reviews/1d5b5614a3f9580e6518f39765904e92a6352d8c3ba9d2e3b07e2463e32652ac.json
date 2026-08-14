@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "1d5b5614a3f9580e6518f39765904e92a6352d8c3ba9d2e3b07e2463e32652ac",
+  "reason": "The view passes only a hardcoded template path to render with no context dict, so no user-controlled data flows into any sink; the request object is used solely as Django's standard request parameter, not as interpreted content. The empty sources list and SafeOutput classification are accurate for this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "lBCPqsw4xRXaAZ2plHz9dhaWGgq+/ALjRLwCBRu2m5qXT3zt9d8ll2AllsdEV6DCTGZs25MaaZ6FuEETTzFbDQ=="
+  },
+  "verdict": "upheld"
+}

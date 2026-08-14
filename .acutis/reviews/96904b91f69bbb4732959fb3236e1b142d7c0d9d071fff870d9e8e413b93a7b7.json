@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "96904b91f69bbb4732959fb3236e1b142d7c0d9d071fff870d9e8e413b93a7b7",
+  "reason": "The function body is a single `pass` statement \u2014 the `request` parameter is never read, so no source, sink, or flow exists, and the empty contract accurately describes the code.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "K/14xkSea3WH/ebdOOOlP/lqfidrV4xWFgK3s5pr7+vBCc7xtjliNrFCTdtpCaCwh4P9X0N7sjB/b2T5rn93CA=="
+  },
+  "verdict": "upheld"
+}

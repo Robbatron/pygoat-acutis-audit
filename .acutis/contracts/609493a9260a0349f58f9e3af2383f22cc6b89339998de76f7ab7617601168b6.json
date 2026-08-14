@@ -1,0 +1,68 @@
+{
+  "chunk_hash": "609493a9260a0349f58f9e3af2383f22cc6b89339998de76f7ab7617601168b6",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "AF_admin.objects.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "PasswordHasher"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.datetime.now"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.timedelta"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "ph.verify"
+      },
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "type"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "user.save"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.POST"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 1160,
+    "path": "introduction/views.py",
+    "start_line": 1122
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "3mZQsomg1uhbsqEz23jX3tB4Dbs0p19z6HK0m++S69YumGfOr74EoWBtJRCKtIjFDVenrt2/QFC0hUSTR7NoBg=="
+  }
+}

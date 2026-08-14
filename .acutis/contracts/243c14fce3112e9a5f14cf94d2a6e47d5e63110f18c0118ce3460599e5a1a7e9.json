@@ -1,0 +1,88 @@
+{
+  "chunk_hash": "243c14fce3112e9a5f14cf94d2a6e47d5e63110f18c0118ce3460599e5a1a7e9",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "JSON.parse"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "JSON.stringify"
+      },
+      {
+        "category": "LogOutput",
+        "name": "console.log"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.appendChild"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.createElement"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.getElementById"
+      },
+      {
+        "category": "OutboundHTTPRequest",
+        "name": "fetch"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "fetch.then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "formdata.append"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "innerText"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "response.text"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then.catch"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "document.getElementById"
+      },
+      {
+        "kind": "call",
+        "name": "response.text"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "javascript",
+  "location": {
+    "end_line": 53,
+    "path": "introduction/static/js/a6.js",
+    "start_line": 24
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "FLzSP9TvvmaglBd2upe031Pd6eeL9M8yEG2SuvE6WnFyR2CmxXZin8QkJhEW6hW5zBZmykFl0Ggs2lMwBD0qCw=="
+  }
+}

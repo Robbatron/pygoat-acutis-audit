@@ -1,0 +1,77 @@
+{
+  "chunk_hash": "bc3efc945836bcea992cccf424fe43313e509b37ab58ec9dd20f4fadc1b2215b",
+  "contract": {
+    "sinks": [
+      {
+        "category": "CommandExecution",
+        "name": "subprocess.Popen"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "process.communicate"
+      },
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.POST.get"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.POST.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "\"dig {}\".format",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "\"nslookup {}\".format",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "re.sub",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "stdout.decode",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "stderr.decode",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 450,
+    "path": "introduction/views.py",
+    "start_line": 415
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "qdXjTrd+OJbakEZwf74izpsvKbzrk1JHpmO0Vhyjzd+7XEtqR75o+RurPwl/aJxvQQut/pWIavdF2jGQ5bbmBA=="
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "chunk_hash": "008bc8195b431c6c6908d63344632b5268c30a3b1f62df35bb05e1d6713b2c06",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "T.save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "Tickets.append"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "gentckt"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "len"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "range"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.POST.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "tickits"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "tickits.objects.all"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "tickits.objects.filter"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.POST.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "int",
+        "transformation_effect": "NarrowsToNumber"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 730,
+    "path": "introduction/views.py",
+    "start_line": 688
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "bwR4wMH0iZI6zFOalkEfFuSaoYBiwQtAjJY+A/sS2mvsH7immqgaDcQjxtAGNB/9OhyJ3JTY6gtw6L9fo9RxAw=="
+  }
+}

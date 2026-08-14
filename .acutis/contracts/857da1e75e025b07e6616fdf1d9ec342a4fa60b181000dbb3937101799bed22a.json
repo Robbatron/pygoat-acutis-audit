@@ -1,0 +1,48 @@
+{
+  "chunk_hash": "857da1e75e025b07e6616fdf1d9ec342a4fa60b181000dbb3937101799bed22a",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "request.form.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "flash"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "url_for"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.form.get"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 76,
+    "path": "dockerized_labs/broken_auth_lab/app.py",
+    "start_line": 59
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "a+FW5ItsI9D2dqTxYtXtjXDmwy48BiYaI5CjRBj9gUVQTzk10HsGBl+YsVooohOg/pIZT0h7O+YkOGXkIJWwAQ=="
+  }
+}

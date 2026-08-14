@@ -1,0 +1,64 @@
+{
+  "chunk_hash": "f79a8eb6775ab142776f1270d4e1de9ba5dcc56ee597fffbf9880ca096242825",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "Challenge.objects.get_or_create"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "open"
+      },
+      {
+        "category": "LogOutput",
+        "name": "self.stderr.write"
+      },
+      {
+        "category": "LogOutput",
+        "name": "self.stdout.write"
+      }
+    ],
+    "sources": [],
+    "transformations": [
+      {
+        "name": "item.get",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "json.load",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "os.path.join",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "self.style.ERROR",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "self.style.SUCCESS",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 44,
+    "path": "challenge/management/commands/populate_challenges.py",
+    "start_line": 13
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "4HdhZH2oE93PbxgWumZJ7tuEWyZxoQY+7yC6zz2x2CDNHLAjqgW/y1qXJeKBP8bfFqq5FTvLWjeFTr6RHwXQAg=="
+  }
+}

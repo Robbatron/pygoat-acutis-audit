@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "3a5c2d14966d1355f506948feb2070f666926cca1222ac502b11c005c442ce84",
+  "reason": "The chunk is a pure identity function with no sinks, dangerous operations, or framework input reads, so no source-to-sink flow exists within it. Notably, the contract also does not declare filter_blog as a neutralizing transform, so nothing certifies it as a sanitizer despite its misleading name.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "VJnAy66MVFZ4DQKgW3XUq325XTALyxH6NGw36s5/LJTd5ZMVXufqy1iv+rTTM3CIP/2KHSWwTRnBy85/lB+oBQ=="
+  },
+  "verdict": "upheld"
+}

@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "eeae9d1425db8b3feed2e59c4e1d784d498e92a7574e3071cb4342189130925c",
+  "reason": "Both sink calls receive only hardcoded literals: render() takes a fixed template path with no context dict, and redirect() takes the constant URL name 'login'. No attribute of the request object or any other client-influenceable value flows into either sink, so the empty source list is accurate and no un-neutralized flow exists.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "F5HXJkbk6+ceS91mt5sNEiV3dA6LmAPFcSVfPYKULyKchfnhmC2bAxmxemxoIeJKC6Z4yrC3vfrbKThiCW8mCw=="
+  },
+  "verdict": "upheld"
+}

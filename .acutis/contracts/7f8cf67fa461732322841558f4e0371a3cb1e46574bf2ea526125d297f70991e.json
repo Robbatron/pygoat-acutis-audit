@@ -1,0 +1,35 @@
+{
+  "chunk_hash": "7f8cf67fa461732322841558f4e0371a3cb1e46574bf2ea526125d297f70991e",
+  "contract": {
+    "sinks": [
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 145,
+    "path": "introduction/views.py",
+    "start_line": 140
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "c6NPtvBr8P/o+Mx+yM+u6qmwd9WgLC6abTYyX7QC+AmbGla942DsiOxvjv+Phvnk+ZXn4BhphfoXkPbE5i86CQ=="
+  }
+}

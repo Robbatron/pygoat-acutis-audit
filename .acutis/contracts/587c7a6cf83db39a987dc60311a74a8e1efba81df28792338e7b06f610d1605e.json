@@ -1,0 +1,43 @@
+{
+  "chunk_hash": "587c7a6cf83db39a987dc60311a74a8e1efba81df28792338e7b06f610d1605e",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "datetime.datetime.now"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "open"
+      },
+      {
+        "category": "LogOutput",
+        "name": "f.write"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "f.close"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 50,
+    "path": "introduction/playground/A9/archive.py",
+    "start_line": 46
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "XLBPJJGrRoF4g9wgfXAw5XPdaGru32RUcbs1OQgBVl+2TY2KUzxQYbSrpawaJjJrQDFkldsErrCaKSPhsFM+Bw=="
+  }
+}

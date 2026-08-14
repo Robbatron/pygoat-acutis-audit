@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "8375b7e38492b1f3ec309c8e5748229cded631aa08c78b7158db72cc63cb1799",
+  "reason": "The chunk contains no user-controlled inputs \u2014 uuid.uuid4() is generated server-side \u2014 and no dangerous operations; str/split merely produce a string that is never passed to any interpreting sink. The empty sources list is accurate and no un-neutralized flow exists.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "E0A3SroLR5Oo8G5iJas+1DZhWo6qfCawI6xLweotl5ghUcmNzCvHITaI4dWOvqMrL7TJMF00X2SVe93yk1eCAQ=="
+  },
+  "verdict": "upheld"
+}

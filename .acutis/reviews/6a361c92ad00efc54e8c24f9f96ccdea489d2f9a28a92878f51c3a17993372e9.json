@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "6a361c92ad00efc54e8c24f9f96ccdea489d2f9a28a92878f51c3a17993372e9",
+  "reason": "The chunk takes no input at all \u2014 no parameters, no reads of user-controllable data \u2014 and only calls privilege-query APIs (IsUserAnAdmin, os.getuid) whose results flow to a boolean return, so there is no source-to-sink flow to neutralize. The only defect found is non-security: `os.Error` is not a real exception class (should be OSError), which would itself raise AttributeError if getuid failed, but that involves no user-controlled data.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "+zEg+ahLCJDQsT8Yu2ThbXNzpkJHnn58nnrgkVAvxhg0JAeSbiBPjEDGs3c1GYVypeDuPtNlHz/JPUPvHnipAw=="
+  },
+  "verdict": "upheld"
+}

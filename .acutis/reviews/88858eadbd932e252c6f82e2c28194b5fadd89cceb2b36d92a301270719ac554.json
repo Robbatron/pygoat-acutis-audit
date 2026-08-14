@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "88858eadbd932e252c6f82e2c28194b5fadd89cceb2b36d92a301270719ac554",
+  "reason": "The parameters `recipent` and `amount` are user-controlled request inputs (view arguments bound from the URL/request) that the contract fails to declare as sources; `amount` flows unvalidated-for-sign into balance arithmetic and `recipent` flows into an ORM lookup, neither traced through the contract, and the whole state-changing transfer runs on a GET with no CSRF token\u2014so the certification of no un-neutralized user-input flows cannot be established.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Ww1NT/eg820gSJXgT0g4rNRDyRybXyCUpMgcYq8OpFeMnvq+mcayi5n+qirxwOsuOSimrXp9YyGSmkAweX+rDQ=="
+  },
+  "verdict": "refuted"
+}

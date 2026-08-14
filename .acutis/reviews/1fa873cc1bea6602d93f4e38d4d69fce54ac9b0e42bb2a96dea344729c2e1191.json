@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "1fa873cc1bea6602d93f4e38d4d69fce54ac9b0e42bb2a96dea344729c2e1191",
+  "reason": "All render calls use hardcoded template paths and constant context values, and redirect('login') targets a hardcoded URL name; no request-derived data (parameters, headers, paths) flows into any sink, so there are no undeclared sources or un-neutralized flows in this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "XPoVfoev+d8oDWlklJVd7lFAfrnMgn/b9Osl9c2UK77J6r8CqiR5amsGnc5ClkSyVWvgLFqsj3LZi7pyu5OAAQ=="
+  },
+  "verdict": "upheld"
+}

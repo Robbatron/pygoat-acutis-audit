@@ -1,0 +1,31 @@
+{
+  "chunk_hash": "75d3fd0af2e828fe148708dc5aa9ab2dfe2d3710644d498b80bbb390d80c8f29",
+  "contract": {
+    "sinks": [],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "self.username"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 97,
+    "path": "introduction/models.py",
+    "start_line": 96
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Su6wcS9T6ZCGjhU5CtSja+U7hH2Wn7GkAKh9EXk30hZz7CyotTnNerPgXd0ZYtb/ezNnFAB2WTTWTmoh5dOBDQ=="
+  }
+}

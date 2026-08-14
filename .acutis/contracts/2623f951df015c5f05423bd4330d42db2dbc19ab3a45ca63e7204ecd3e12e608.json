@@ -1,0 +1,26 @@
+{
+  "chunk_hash": "2623f951df015c5f05423bd4330d42db2dbc19ab3a45ca63e7204ecd3e12e608",
+  "contract": {
+    "sinks": [],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 87,
+    "path": "challenge/views.py",
+    "start_line": 85
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "6440/42JowgRuOOg0YVjOKEH/gS4Cjb302U0xih4WCXPj9zoCbLmxvDBtscVVtje8b/6g1ZMGcqBdS50tdSgAQ=="
+  }
+}

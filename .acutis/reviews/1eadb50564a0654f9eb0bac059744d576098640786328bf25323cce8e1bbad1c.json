@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "1eadb50564a0654f9eb0bac059744d576098640786328bf25323cce8e1bbad1c",
+  "reason": "The view passes only a hardcoded template name to render with no context data; no request-derived value reaches any sink, so there is no user-controlled flow to refute. The undeclared request source is unused, and the only weakness (returning None for non-GET methods) is a functional bug, not an injection flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "6muo36zggeZ75KO61Aa/kHcD0FsC0M7yCNZnvoqZMAS1TV4skh3dU5wllG9UjjDF4Q+KblKUJB2Yb8WUAAKxAw=="
+  },
+  "verdict": "upheld"
+}

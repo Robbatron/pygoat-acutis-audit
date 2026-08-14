@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "1e20907ba45ae3580e4e96355cffe2898dc2dadfeda070572cc6dd5146280d0c",
+  "reason": "The view renders a hardcoded template ('mitre/mitre_top11.html') with no context data; no request-derived value reaches the render call or any other operation, so there is no user-controlled flow to refute. The only defect is a non-security one: non-GET requests fall through and return None.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "7UanOHXFqEcHTb/izElQSJCo2MGwQTitCoXTmDxU80xYQk3KX4pBRsMkLd2xXj/gWO8QxOUOTmqbwKyvjP+uAw=="
+  },
+  "verdict": "upheld"
+}

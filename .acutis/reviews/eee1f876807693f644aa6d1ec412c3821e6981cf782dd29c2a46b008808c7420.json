@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "eee1f876807693f644aa6d1ec412c3821e6981cf782dd29c2a46b008808c7420",
+  "reason": "The view renders a hard-coded template path with no context data; the request object is passed only as the framework-required first argument to render, and no user-controlled value reaches the template name, context, or any other sink. No undeclared sources or misclassified sinks exist in this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "0ukkMgPIY6Tme47mmNsx/zz9iP5RLvKbjlj1Fy+Ki5/uCjeY7tu1zlSNaDMxo7S27ESzSkeyi+lzePKL9T5yAw=="
+  },
+  "verdict": "upheld"
+}

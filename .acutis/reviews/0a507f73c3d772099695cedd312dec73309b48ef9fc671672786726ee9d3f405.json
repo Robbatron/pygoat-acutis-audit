@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "0a507f73c3d772099695cedd312dec73309b48ef9fc671672786726ee9d3f405",
+  "reason": "The only user-controlled inputs (POST 'name'/'pass') flow to a parameterized Django ORM .filter() call (no SQL injection) and into a render() template context, where Django's default auto-escaping neutralizes XSS; there are no command, path, eval, or raw-HTML sinks in this chunk.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "/NlSwfoMFV37DTmQraZeU0WWS0gPu84OCHkp/uzhuOBoBPB1CTMRVvZKDUvsArsVQVHUWFIVZteKV1V+4pHbDQ=="
+  },
+  "verdict": "upheld"
+}

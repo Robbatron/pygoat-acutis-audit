@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "ddde378437fd545819ee85c97bb9ada06841d4d2e5667557fa1e926ad9526e76",
+  "reason": "The only user-controlled input, request.POST.get('code'), is used solely in read-only string containment checks (`in`) and never flows to any sink \u2014 every JsonResponse emits a constant string literal, so there is no reflection or execution of user data into HTML, SQL, a command, a path, or code.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-opus-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "lrUJi8WRcHHC0n7B7lGfKilpqPrZQWuntYbIBfLICkfY5v9qNEgwykdeCZo0cPDv9Hz4T9gNTyFJQpBTjLn3Dw=="
+  },
+  "verdict": "upheld"
+}

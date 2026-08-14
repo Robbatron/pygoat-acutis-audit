@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "efcce2837e353b1ee834388a5d005535a019fb1242ed5a353d65b33bccc44544",
+  "reason": "The view passes only a hardcoded template path to render with no context data, so no user-controlled value reaches any sink; the undeclared request object never flows into the output within this chunk. The missing non-GET return path yields None (a 500 error), which is a robustness issue, not an injection flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "vooCE5f5XXdokdNIOaT5xm2iU4leSMobIEFY8uun7663c4yRWGvyWJDDoRYTzz7spX8rlS2MWSVp9Ej29JnPAw=="
+  },
+  "verdict": "upheld"
+}

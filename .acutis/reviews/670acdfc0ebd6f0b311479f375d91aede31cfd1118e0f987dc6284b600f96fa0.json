@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "670acdfc0ebd6f0b311479f375d91aede31cfd1118e0f987dc6284b600f96fa0",
+  "reason": "The only operation is str() coercion in __str__, which does not interpret its input as HTML, SQL, a command, a path, or code; even if self.name is user-controlled (e.g., an ORM attribute), converting it to a string introduces no dangerous sink, so the SafeOutput classification holds.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "w44p7DeiaL61hoeT2ucGLuWMrz4H9T1QoOpOOlNI/+j0xxBD9p+CaS41lx1jgrVZzOnaQEVZhBr/B143wJMKCA=="
+  },
+  "verdict": "upheld"
+}

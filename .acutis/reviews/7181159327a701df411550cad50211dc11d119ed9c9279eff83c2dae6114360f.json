@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "7181159327a701df411550cad50211dc11d119ed9c9279eff83c2dae6114360f",
+  "reason": "The view takes no user-controlled data: the request object is passed to render only for context processing, the template path is a hardcoded literal, and no context dict is supplied, so no tainted flow into HTML output exists. The contract's empty source list and SafeOutput sink match the actual behavior of rendering a static template.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "18hEhZGQ6gf5PtNsnSVIHK4vN12eN7LjeqQXVKg5PzMsmlUQekDcIH/CZS0u2b0QENi+4/+M13axUbV82EtYCQ=="
+  },
+  "verdict": "upheld"
+}

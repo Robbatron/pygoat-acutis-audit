@@ -1,0 +1,44 @@
+{
+  "chunk_hash": "e7cf07935f028c461b8aa6ea664631a111a7660a67e66c5c2a5ebe714a492640",
+  "contract": {
+    "sinks": [
+      {
+        "category": "UnsafeDeserialization",
+        "name": "yaml.load"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.FILES[\"file\"]"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 569,
+    "path": "introduction/views.py",
+    "start_line": 551
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "K6/ysaP5Bq2Iq70fwpD6hAyABCBUYWC5e6fVhhesAobQ6R5ZPbXHA75AQuIFQC4v7uE06JIPTEhLh2so2DHLBw=="
+  }
+}

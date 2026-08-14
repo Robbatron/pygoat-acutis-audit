@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "e7114b8c6a65795c38329b236a1b31db3db514641c16cff81ec00a8f57159755",
+  "reason": "All values flowing into the DOM operations are hardcoded literals ('active', 'block', 'none'); classList.toggle and style.display assignments with constant strings interpret no user-controlled data, and the code reads no user-influenced input at all, so there is no undeclared source, mislabeled sink, or un-neutralized flow.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "1qz22MzpJwMluoSnXK5Efa2sMTCGCb6eVQkAb24pA4FEM+XERaommN9Hf+oiU1LOG9J2yunP3+wlJQKCRNwUBw=="
+  },
+  "verdict": "upheld"
+}

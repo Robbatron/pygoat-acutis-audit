@@ -1,0 +1,72 @@
+{
+  "chunk_hash": "cc3a6b293ee0f37647d90ad4712e9aa1045183adeadfb1b9babc318f1c6f6987",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "colorama.deinit"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "colorama.init"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "input"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "os.getcwd"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "print"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "remove_pygoat"
+      },
+      {
+        "category": "FileSystemPath",
+        "name": "rmtree"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "sys.exit"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "uninstall_pip"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "uninstall_pip_packages"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "input"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 136,
+    "path": "uninstaller.py",
+    "start_line": 97
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "26SluLMh1GXgPQRAxV9U+UZr4fMA/VgLInUIZ3oQfkYgnyEtU9XUrKuJ3wc1F5qeY57+l5vbVlQI/mY8IW5XBA=="
+  }
+}

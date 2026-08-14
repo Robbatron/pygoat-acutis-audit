@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "9e6eea2fee9bf8541e24b4e81919ce3878e893eb6c6411a88f8415e52dc01dd5",
+  "reason": "The `token` parameter is user-controlled (a Flask route/query value), yet the contract declares an empty sources list, making the certification vacuous \u2014 no flow into the render_template TemplateData sink was ever analyzed. The membership check against password_reset_tokens is the only real neutralizer, and it is not declared as a transform, so the certification does not rest on it.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "7sdFBna/nXYDEh26DVkq3A/RQWWV+HpwQeeUPVNMhxikeNr8QsQEPtUJtlCGTHYYPQn3qX6+7ZDpC1ClQqscDA=="
+  },
+  "verdict": "refuted"
+}

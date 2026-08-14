@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "a1f1d27a71cd1c94f8ce340d828fbd35fa2fb6d0c7632e18ae9b8fb13eda1d60",
+  "reason": "The chunk is a no-op method whose body is `pass`; the `msg` parameter is never read, stored, or forwarded, so there are no sources, sinks, or flows for the empty contract to miss.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "YE20s5LxLG8U9268YUzcctnUWkOByEf2zSlztdNYOgJ4+irhhVyschoWzTB5o4WIpEKchHu90gB0bgq+5znpAA=="
+  },
+  "verdict": "upheld"
+}

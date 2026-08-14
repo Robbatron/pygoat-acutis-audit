@@ -1,0 +1,2743 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "acutis-audit",
+          "version": "0",
+          "informationUri": "https://acutis.dev",
+          "rules": [
+            {
+              "id": "CWE-113",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-117",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-1336",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-22",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-319",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-502",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-601",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-78",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-79",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-89",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-918",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "CWE-94",
+              "shortDescription": {
+                "text": "Proved un-neutralized flow in shipped code"
+              }
+            },
+            {
+              "id": "acutis-audit/review-refuted",
+              "shortDescription": {
+                "text": "Chunk is not certified: undetermined under the audit gate"
+              }
+            },
+            {
+              "id": "acutis-audit/verified",
+              "shortDescription": {
+                "text": "Chunk is not certified: undetermined under the audit gate"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CWE-113",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'token' reaches HTTPHeader boundary 'response.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "029980c622f5ba69b6920672ec4dcf8fce79b6367c6713ef0bd55e3b72fc7353"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1179,
+                  "endLine": 1205
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request.form.get' reaches HTMLOutput boundary 'render_template'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "08f69c69a2789da447ddaedfb7fc62519441e578e9d7299f9dcffc458a403e76"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/insec_des_lab/main.py"
+                },
+                "region": {
+                  "startLine": 22,
+                  "endLine": 28
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info' | Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.warning' | Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.info' | Tainted data from 'request.META.get, request.POST.get' reaches LogOutput boundary 'logging.error'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "096c914e40336622289e263b9abfd26f48965cb56ee31cbc1f70070147854e7f"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 645,
+                  "endLine": 673
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "0f621df399354d323f6b7a2b5243b6d670261010601b97602afc825012c214df"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/archive.py"
+                },
+                "region": {
+                  "startLine": 52,
+                  "endLine": 56
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The `request` parameter is a framework request object \u2014 a user-controlled input \u2014 yet the contract declares zero sources, and the code stores it on `self.request`, propagating tainted data beyond the chunk with no declaration. The certification rests on a contract that models nothing, so it cannot establish the code is safe."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "11eeb8c658d5a8cda76f56b989a528525d7e6bdc8f368b00585f171c0004aece"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/archive.py"
+                },
+                "region": {
+                  "startLine": 43,
+                  "endLine": 44
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-22, CWE-94). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join' | Tainted data from 'filename' reaches FileSystemPath boundary 'open' | Tainted data from 'code' reaches CodeEvaluation boundary 'f.write'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "12b5a512b31ecad16a339e156540a6dfcaded4b4228a8ad3830eeba8639dc198"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/apis.py"
+                },
+                "region": {
+                  "startLine": 126,
+                  "endLine": 138
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'filename' reaches FileSystemPath boundary 'open'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "154f45c4fe727cd6714f7dd46afb8aebd3bec21ed1ed3aa3f4c9297cbf718ebc"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/ssrf/main.py"
+                },
+                "region": {
+                  "startLine": 4,
+                  "endLine": 12
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-117, CWE-89). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'name' reaches LogOutput boundary 'print' | Tainted data from 'password' reaches LogOutput boundary 'print' | Tainted data from 'sql_query' reaches LogOutput boundary 'print' | Tainted data from 'sql_query' reaches SQLQuery boundary 'sql_lab_table.objects.raw'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "194949f379a0fe8cd79d8e05749d013052a91486451afcb3f1e57fe3b239a65b"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 855,
+                  "endLine": 904
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-113",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-113). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie' | Tainted data from 'email' reaches HTTPHeader boundary 'html.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "1d17b4f366d59cf7c07b9a5365250d39cc923f239a47aa3214d14d8c14bb4eee"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 493,
+                  "endLine": 518
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: Tainted username (source form.cleaned_data.get, with both declared transforms NoEffect) flows into messages.success, which the contract mislabels SafeOutput: Django messages are later rendered into HTML template output, so the interpolated f-string is an HTML-context sink whose safety depends entirely on template autoescaping outside this chunk and is not established by anything the certification verified. Additionally, the code stores credit card, SSN, and API key material in cleartext via UserData.objects.create, a sensitive-data sink the contract waves through as SafeOutput."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "223ed5af78247f22e8f629fbeff78e74eba05f663666dd4e8912d5181ee46968"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py"
+                },
+                "region": {
+                  "startLine": 44,
+                  "endLine": 66
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-78). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "2295db06b8e9e2dc265ee49d997f901c0f45e1705f61a94c9263839451cc2609"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 232,
+                  "endLine": 234
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request' reaches HTMLOutput boundary 'render'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "235458145439af3958a3bed814352fe7e5c6179dfbd6d98d796ee947edc02627"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 193,
+                  "endLine": 197
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log' | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "243c14fce3112e9a5f14cf94d2a6e47d5e63110f18c0118ce3460599e5a1a7e9"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a6.js"
+                },
+                "region": {
+                  "startLine": 24,
+                  "endLine": 53
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-502",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'token' reaches UnsafeDeserialization boundary 'pickle.loads'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "27b0dcfa723bc9a45ac167c0a3fd25048ab572ac82c72181397351ffc14d54ed"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 205,
+                  "endLine": 221
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract declares only request.user as a source and omits the `challenge` view parameter, which is user-controlled URL input flowing into Challenge.objects.get(name=challenge); although the ORM parameterizes SQL here, the failure to declare this source means the certification did not actually account for the primary untrusted input, so the certification cannot be convincingly established as correct."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "2a0dd36ac3751898fca6768526d6881b4e55c42e2d6f4dc25821911938b3140f"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/views.py"
+                },
+                "region": {
+                  "startLine": 12,
+                  "endLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-502",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'decoded_data' reaches UnsafeDeserialization boundary 'pickle.loads'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "2acb574fdb9deb5bc0f0ba693532d13da0cbd431f7534171f135239411a3f495"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/insec_des_lab/main.py"
+                },
+                "region": {
+                  "startLine": 31,
+                  "endLine": 48
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data' reaches LogOutput boundary 'console.log' | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "305afb526b328a6fcdcdb8c965d911fc2f20d0eab34cfa64f6bc7c3f9ecd1fca"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a7.js"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 27
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: sys.argv is an undeclared user-controlled source flowing directly into execute_from_command_line, which the contract mislabels as SafeOutput even though it interprets its input as commands (Django management command dispatch, including arbitrary code paths like shell/dbshell). While this is the conventional trust model for a local manage.py entrypoint, the contract as written does not establish that boundary \u2014 it simply omits the source and mislabels the command-interpreting sink."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "324efc1167569fc059f76d5a7f6464260e366213152948728c488ee676128367"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/manage.py"
+                },
+                "region": {
+                  "startLine": 7,
+                  "endLine": 18
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-601",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect' | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "334d308b77ff10cc59c90201c6ceba5e23c8b3b214d0cc5f2366e4d92c8c2a7f"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/broken_auth_lab/app.py"
+                },
+                "region": {
+                  "startLine": 79,
+                  "endLine": 95
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-918",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-319, CWE-918). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url' reaches OutboundHTTPRequest boundary 'xhr.open' | Tainted data from 'xml' reaches NetworkTransmission boundary 'xhr.send'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3465b1015ece160ecd9da9b34838ab83d69dd33778702916d015320e61673522"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/Lab/xss.js"
+                },
+                "region": {
+                  "startLine": 27,
+                  "endLine": 40
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "35edbfc82cfef10d05d22b045a8bde605855b2aaa7b0bb254b623242b40a416b"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py"
+                },
+                "region": {
+                  "startLine": 87,
+                  "endLine": 109
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-78, CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'command' reaches CommandExecution boundary 'command_out' | Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "37481807f3b953e2d9bb37d6a4232a4c1db83bb83f016ed7e06291233238b387"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 238,
+                  "endLine": 247
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract declares zero sources, so the certification is vacuous: `password` is user-controlled input that was never modeled, meaning no flow was actually analyzed. Additionally, labeling hashlib.sha256 as SafeOutput mislabels the operation \u2014 a single unsalted, fast SHA-256 (with the reversed-hexdigest gimmick adding no security) is an inadequate password-hashing construction (CWE-916/CWE-759), so the sink does not neutralize the property that matters for password storage."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "397ceaa5efcdd1cabb55274d587ae3debe837df980f14ab4b8c86b5a75308ce4"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/utility.py"
+                },
+                "region": {
+                  "startLine": 58,
+                  "endLine": 59
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3ac6dd37ca7e214dd3c42a88a46a231adda04f3c600c68a3542702061543b209"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/Lab/ssrf.js"
+                },
+                "region": {
+                  "startLine": 83,
+                  "endLine": 83
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The only 'sanitization' is stripping the literal substrings '<script>' and '</script>' (which the contract itself marks as NoEffect), leaving user-controlled POST 'username' able to inject XSS via alternate vectors (e.g. <img src=x onerror=...>, <svg onload=...>, mixed-case <ScRiPt>, or split tags), and it flows unescaped into render() as TemplateData; since the target is an XSS lab and the template (not shown) plausibly disables Django autoescaping via |safe or autoescape off, the certification of no un-neutralized source-to-sink flow cannot be established."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3b4e2f54622aad1b806023eeeaa7c948d69ea4f94200c0c5aabe1c9506eb2186"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 106,
+                  "endLine": 120
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract blanket-declares `render` as SafeOutput, but render is an HTML-producing sink whose safety depends entirely on the unseen lab2.html template (Django autoescaping is defeated by |safe, autoescape off, or attribute/JS contexts); user-controlled request.GET['username'] flows into it with zero declared transforms, and in a deliberately-vulnerable OWASP lab view this is precisely the reflected-XSS pattern. Safety cannot be established from this chunk, so the SafeOutput labeling is an unverified assumption, not a proof."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3c6874fbc5af0cfb9f47f16fd6fb3e9e3f8566d41d54127d4aef5032b7b3daea"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1220,
+                  "endLine": 1226
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'UserData.objects.get' reaches LogOutput boundary 'print'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3de28ed8be5fd9fe02fea36f489e9d4b3eb5701ce1f99fd5654ba597a916b41d"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py"
+                },
+                "region": {
+                  "startLine": 69,
+                  "endLine": 84
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-113, CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'cookie' reaches LogOutput boundary 'print' | Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "3ea2c0822e6b91b3cc909a495df9439c4096e8a1348d3a3799365e3cee267d63"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1049,
+                  "endLine": 1084
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-78",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-78). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "40857163ad2b58c671668ec28e23a0adbe6eef15505e6714e0f22f48478de896"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/views.py"
+                },
+                "region": {
+                  "startLine": 68,
+                  "endLine": 83
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The user-controlled `q` (request.GET.get) is reflected into the rendered template via `{'query': q}` as arg-2 TemplateData, and no HTML-escaping transform is declared for that flow; the certification's safety rests entirely on Django auto-escaping in an unseen template literally named `xss_lab.html`, which by its very purpose almost certainly disables escaping (e.g. `|safe`/`autoescape off`), so a reflected XSS flow cannot be ruled out \u2014 and the stored `ceo`/`about` DB values raise the same un-neutralized second-order concern."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "440296bd314c2a64406ce7383124b503155356b8a3e43ded2c4becc22f930c14"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 93,
+                  "endLine": 103
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/verified",
+          "level": "warning",
+          "message": {
+            "text": "Contract coverage incomplete for parsed call sites. | Contract missing coverage for 14 taint-reachable call site(s): \"\\n\".join, code.split, del_l.append, extracted_code.append, extracted_code[i].split, extracted_code[i].split('{')[1].split, f.close, f.write, len, list_input.remove, open, os.path.dirname, os.path.join, range"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "4648c7fa03b8d07f8589e4ea017b21edbc7f48f49c961752a4610439ce39c5cc"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "verified",
+            "kernelDecision": "BLOCK_INCOMPLETE",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/utility.py"
+                },
+                "region": {
+                  "startLine": 9,
+                  "endLine": 38
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: render(request, 'Lab/A10/debug.log') treats the client-supplied request as a template-rendering source whose output is returned with Content-Type text/plain; the contract declares zero sources and labels render as SafeOutput, ignoring both the request source and the fact that render interprets its input as a Django template (SSTI/template-injection and sensitive debug-log disclosure), so the un-neutralized flow is not accounted for."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "4869455fd26435640c75c94468371ac01dcfcc7e7a127a56832bbf0b345feec3"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 636,
+                  "endLine": 639
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches LogOutput boundary 'L.info'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "4c132e7cd6df5f9086cff2b337016953e82dd474674917d86249673d55e2e86d"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/archive.py"
+                },
+                "region": {
+                  "startLine": 8,
+                  "endLine": 33
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request' reaches HTMLOutput boundary 'render'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "50258f2e4237e7bb81e3573c068335ffc5ec8557a31e08e34e180bad362bc178"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 409,
+                  "endLine": 413
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-918",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-918). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "55e9c4ce77dbe5774106072fcd6239407cbdc7c1f10a6229c9ce305e0769a52e"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 956,
+                  "endLine": 966
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "587c7a6cf83db39a987dc60311a74a8e1efba81df28792338e7b06f610d1605e"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/archive.py"
+                },
+                "region": {
+                  "startLine": 46,
+                  "endLine": 50
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-22, CWE-601). The issue cards below show where data flows from a source into a sensitive sink. | Function 'filter_blog' has no contract clause. Zero Trust: cannot verify safety without explicit contract coverage. | Tainted data from 'filename' reaches FileSystemPath boundary 'open' | Tainted data from 'request.POST[\"blog\"]' reaches HTTPRedirect boundary 'redirect'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "5af93c7d672f48d85eeb1a431acd5a80f97bd567795dfa7db7c5c1b97486538f"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 975,
+                  "endLine": 1000
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "5c13fb6a7a1435db159b28ded6c8fcc85e3c6a671a45f690787f159c2253660b"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a7.js"
+                },
+                "region": {
+                  "startLine": 19,
+                  "endLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'password' reaches LogOutput boundary 'print' | Tainted data from 'name' reaches LogOutput boundary 'print'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "5e84b011842703f32f34e4564894642cfb101685a2f2597a86f3c0e35897762a"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 747,
+                  "endLine": 780
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'type' reaches LogOutput boundary 'print'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "609493a9260a0349f58f9e3af2383f22cc6b89339998de76f7ab7617601168b6"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1122,
+                  "endLine": 1160
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-918",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-918). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab' | Tainted data from 'inputs' reaches OutboundHTTPRequest boundary 'main.ssrf_lab'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "63fc8df7281726b0861e31e6cac808a0d06b6f9a0929cd6efc564a674db613f4"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/apis.py"
+                },
+                "region": {
+                  "startLine": 23,
+                  "endLine": 54
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-601",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-113, CWE-601). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect' | Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie' | Tainted data from 'session_token' reaches HTTPHeader boundary 'response.set_cookie' | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "6740f909d9826eb9dfd89396819a4f67f249b1ad706a2cf74722166585b32d67"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/broken_auth_lab/app.py"
+                },
+                "region": {
+                  "startLine": 36,
+                  "endLine": 56
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-94",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-79, CWE-94). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'expression' reaches CodeEvaluation boundary 'eval' | Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "68b45d713f6ab81405614073949da2a5614657207ffdbc57a7a029be28d39535"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 215,
+                  "endLine": 221
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '\"File not found: {}\".format' reaches LogOutput boundary 'CommandError'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "69cba706e8b0b980b047d81af07b73a61e0cada92aad563b5eec6c63c0275ecb"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/management/commands/populate_challenge.py"
+                },
+                "region": {
+                  "startLine": 9,
+                  "endLine": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract omits `request.COOKIES.get('admin')` as a user-controlled source (cookies are client-controlled, and here the cookie value gates admin-level output), and user-controlled `name` from `request.POST` flows into the `render` context as `username`, which is an HTML-output sink whose safety depends on unseen template escaping yet is blanket-labeled SafeOutput with no declared transform \u2014 so a reflected-XSS flow cannot be convincingly ruled out."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "6bad320c472f442545c46ad0b0f2262a5ef1fcb624df3196d1bc0eb395e3ddb5"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 342,
+                  "endLine": 381
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-78, CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse' | Tainted data from 'command.split' reaches CommandExecution boundary 'subprocess.Popen' | Tainted data from 'chal.docker_image, chal.docker_port' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "6c7e35058af8361597ada15e3dd33c9abd79ee950ba3200004249e4faa846fd6"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/views.py"
+                },
+                "region": {
+                  "startLine": 27,
+                  "endLine": 64
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract whitewashes random.choices as SafeOutput, but it is Python's non-cryptographic Mersenne Twister PRNG being used to mint an API credential (CWE-330/CWE-338): its output is predictable and recoverable from observed keys, so the security-sensitive operation is mislabeled and the certification of the code as safe does not hold; secrets.token_urlsafe or secrets.choice is required."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "6d6cefe7ed25da42a1a0dce61c0eb6bd0cbd5780073e69742031ab6934ce3522"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py"
+                },
+                "region": {
+                  "startLine": 38,
+                  "endLine": 42
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request' reaches HTMLOutput boundary 'render' | Tainted data from 'request' reaches HTMLOutput boundary 'render' | Tainted data from 'request.headers.get' reaches HTMLOutput boundary 'render'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "6f6c287ab74b7ee8af80f3263b01dc4509855c2dcdf7f7cf9c157c41d718b334"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 535,
+                  "endLine": 540
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 7 high-severity findings (CWE-117, CWE-22). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches LogOutput boundary 'print' | Tainted data from 'cwd' reaches FileSystemPath boundary 'os.listdir' | Tainted data from '<expr>' reaches LogOutput boundary 'print' | Tainted data from 'filename' reaches FileSystemPath boundary 'os.remove' | Tainted data from '<expr>' reaches LogOutput boundary 'print' | Tainted data from '<expr>' reaches LogOutput boundary 'print' | Tainted data from 'filename' reaches FileSystemPath boundary 'rmtree'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "72e99e5b38077d2f90e053dd74628fecc5a08760284bbfd3a0c984a01ff7fe24"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "uninstaller.py"
+                },
+                "region": {
+                  "startLine": 73,
+                  "endLine": 94
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches LogOutput boundary 'f.write'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "73de727b9753cb6d293e25e708c12a8fe6352f4119a2b70258a50c396c3cf2b0"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/archive.py"
+                },
+                "region": {
+                  "startLine": 58,
+                  "endLine": 62
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "7a633e79dbf055b6a54bb56198c59fe57b5383a114c40432019879d29c4ccbb9"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a6.js"
+                },
+                "region": {
+                  "startLine": 1,
+                  "endLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-113",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 4 high-severity findings (CWE-113, CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie' | Tainted data from 'user_name' reaches LogOutput boundary 'print' | Tainted data from 'passwd' reaches LogOutput boundary 'print' | Tainted data from 'obj.userid' reaches HTTPHeader boundary 'response.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "7abb51505cbc7a5ad5be265df5a2e09c6c8431d9fb619d8cf5c583b4ef9dfa31"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 299,
+                  "endLine": 325
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The contract declares execute_from_command_line as SafeOutput, but it interprets its argument (sys.argv, an undeclared external input) as a command name and dispatches to arbitrary Django management commands including shell/dbshell/runscript-style code execution \u2014 the certification holds only under an implicit trusted-operator assumption the contract never states, since it declares zero sources and mislabels a command-dispatch sink as safe."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "7ce4c147aad2d50b75579c7a68045712d528107c605b3449acb5fb13c45ba7aa"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "manage.py"
+                },
+                "region": {
+                  "startLine": 7,
+                  "endLine": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'user_agent' reaches LogOutput boundary 'print'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "7f6141b6d530e688680730672cd8f0350d84d51e3a5111381803a3efe2e81047"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 783,
+                  "endLine": 820
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-601",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect' | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "857da1e75e025b07e6616fdf1d9ec342a4fa60b181000dbb3937101799bed22a"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/broken_auth_lab/app.py"
+                },
+                "region": {
+                  "startLine": 59,
+                  "endLine": 76
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-502",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request.body.decode' reaches UnsafeDeserialization boundary 'parseString'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "867691ad4c87dbf540da816a4778d3d7130e9ccb2cba149b0f5f2697a6a22be2"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 256,
+                  "endLine": 270
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: render() is declared SafeOutput, but Django's render interprets the template as HTML and the response is fully attacker-influenceable only if the template embeds request data; more importantly the contract declares zero sources while request.user.is_authenticated is a framework request read, so any user-controlled data reaching the xss.html template (the lab's evident purpose) would flow unchecked \u2014 the certification cannot be convincingly established as correct."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "87ecb111fa9fe1bb125230f4aaf55768dd046891cbef4157badf3ea3095ace9b"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 87,
+                  "endLine": 91
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'UserData.objects.all' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "884ecd1fc528f3c54ad2fd059c1c456d1d52341ddf5b1d4ffd7ab4cdcfa29292"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py"
+                },
+                "region": {
+                  "startLine": 112,
+                  "endLine": 132
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The parameters `recipent` and `amount` are user-controlled request inputs (view arguments bound from the URL/request) that the contract fails to declare as sources; `amount` flows unvalidated-for-sign into balance arithmetic and `recipent` flows into an ORM lookup, neither traced through the contract, and the whole state-changing transfer runs on a GET with no CSRF token\u2014so the certification of no un-neutralized user-input flows cannot be established."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "88858eadbd932e252c6f82e2c28194b5fadd89cceb2b36d92a301270719ac554"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 191,
+                  "endLine": 210
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-113",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'cookie' reaches HTTPHeader boundary 'response.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "8a35269a8452aa33efc691d4ee1f9d973d25f7b3e439ae7e90a67531359270ff"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 155,
+                  "endLine": 174
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The re.sub only strips alphanumeric characters, leaving all HTML-significant characters (<, >, /, \", =, special chars) intact, yet the contract labels this transform as 'NoEffect' and the result flows into a TemplateRenderer sink where it is rendered as HTML \u2014 a JSFuck/markup XSS payload survives, so the certification of no un-neutralized flow is wrong."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "8b5df15e8c43ff98adc2e394c746710962652921100a32f1dca1b58bf97bb60d"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 122,
+                  "endLine": 136
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-601",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-601). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect' | Tainted data from 'url_for' reaches HTTPRedirect boundary 'redirect'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "8ebdad888b4ec41e48707c96514d744250ec40437e0d824e5ad50454849b686a"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/broken_auth_lab/app.py"
+                },
+                "region": {
+                  "startLine": 104,
+                  "endLine": 120
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-918",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-918). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'url' reaches OutboundHTTPRequest boundary 'requests.get'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "930481181ca4b08dccfcdd13de92434b6ef43bbe9991afbed8c91283e597698b"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A6/soln.py"
+                },
+                "region": {
+                  "startLine": 4,
+                  "endLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The `token` parameter is user-controlled (a Flask route/query value), yet the contract declares an empty sources list, making the certification vacuous \u2014 no flow into the render_template TemplateData sink was ever analyzed. The membership check against password_reset_tokens is the only real neutralizer, and it is not declared as a transform, so the certification does not rest on it."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "9e6eea2fee9bf8541e24b4e81919ce3878e893eb6c6411a88f8415e52dc01dd5"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dockerized_labs/broken_auth_lab/app.py"
+                },
+                "region": {
+                  "startLine": 98,
+                  "endLine": 101
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: obj.userid is an ORM attribute read that flows into both response.set_cookie (an HTTPHeader sink) and render_to_string, yet it is never declared as a source, so that flow was never analyzed and no transform neutralizes it on the cookie/header path; additionally the render_to_string=EscapesHTML claim cannot be established without the auth_success.html template, which in a deliberately-vulnerable 'AUTH Lab' may disable autoescape or mark fields |safe, leaving username/name reflected as XSS."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "a3806be202ac09519c7713d8e86eae056a4f3c946775c75ed4dc2680f3a62244"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 279,
+                  "endLine": 297
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data.vulns' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "a4d76a354f07d9d81ce2a6d85c837aaa7a8479d5493581286e84040150014d10"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a6.js"
+                },
+                "region": {
+                  "startLine": 38,
+                  "endLine": 51
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-89",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-89). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'sql_query' reaches SQLQuery boundary 'login.objects.raw'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "a6d99b359a6a6a9936f674c81fd3444a0ef0d0c46bc1a0db186711d1ef06d3eb"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 147,
+                  "endLine": 189
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'result' reaches LogOutput boundary 'console.log' | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "b1662896d61b88966d64559a92d3280cb7e2618850437c34d1df4a7349e5fbc6"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/Lab/ssrf.js"
+                },
+                "region": {
+                  "startLine": 58,
+                  "endLine": 84
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-94). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'val' reaches LogOutput boundary 'print' | Tainted data from 'val' reaches CodeEvaluation boundary 'eval'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "b1c76198e885cbfb5a763d170a4ac7a33867622e389c5c564fe411108f7a5a88"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 453,
+                  "endLine": 469
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-79",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request' reaches HTMLOutput boundary 'render' | Tainted data from 'comments.objects.first' reaches HTMLOutput boundary 'render'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "b37fd74c1f0d339c3549127a79b0fe50f714e85b5702c56a70b27993d57cff1d"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 240,
+                  "endLine": 252
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The code reads request.META HTTP_X_FORWARDED_FOR (fully client-controlled) but the contract mislabels request.META.get as a SafeOutput sink; more importantly the IP is used in an authorization decision (ip == '127.0.0.1' grants access), and since X-Forwarded-For is attacker-spoofable this is an access-control bypass the certification ignores."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "b576f4e5d9ee2b6472f87df78eb02db7d32a28803820700e888c89fcbd3019aa"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 942,
+                  "endLine": 953
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'len' reaches LogOutput boundary 'print' | Tainted data from '<expr>' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "b7643eebf6afabf84674df3ddd64dadc756db8f9e8dc9c38c97ec5cd08d87b8e"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/apis.py"
+                },
+                "region": {
+                  "startLine": 113,
+                  "endLine": 123
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 6 high-severity findings (CWE-22, CWE-79, CWE-918). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join' | Tainted data from 'dirname' reaches FileSystemPath boundary 'os.path.join' | Tainted data from 'log_filename' reaches FileSystemPath boundary 'open' | Tainted data from 'api_filename' reaches FileSystemPath boundary 'open' | Tainted data from 'request.POST.get' reaches OutboundHTTPRequest boundary 'requests.request' | Tainted data from 'request.POST.get' reaches JSONOutput boundary 'JsonResponse'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "bac38cc9a2717f1e5b832b9995e5466ffb96c3314384383d8a8a258635380922"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/apis.py"
+                },
+                "region": {
+                  "startLine": 61,
+                  "endLine": 90
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-117, CWE-78). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'os' reaches LogOutput boundary 'print' | Tainted data from 'command' reaches CommandExecution boundary 'subprocess.Popen' | Tainted data from 'request.POST.get' reaches LogOutput boundary 'print'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "bc3efc945836bcea992cccf424fe43313e509b37ab58ec9dd20f4fadc1b2215b"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 415,
+                  "endLine": 450
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data.logs' reaches LogOutput boundary 'console.log' | Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "c0f74d7159677293bb9afdae6a351081992ae7f58466a64a147f798b5132414a"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a9.js"
+                },
+                "region": {
+                  "startLine": 34,
+                  "endLine": 43
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 3 high-severity findings (CWE-117, CWE-79). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'data.logs' reaches LogOutput boundary 'console.log' | Tainted data from 'data.logs[i]' reaches HTMLOutput boundary 'innerHTML' | Tainted data from 'error' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "c14c351bfd07c0c31d6ea1407c944d4fc1d13cac471cdb231a022bd581c52795"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/js/a9.js"
+                },
+                "region": {
+                  "startLine": 13,
+                  "endLine": 45
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: The hashing transform is trivially bypassable: any user-supplied flag that already starts with the literal string 'hashed_' flows to super().save() completely un-neutralized, so an attacker can persist arbitrary raw content (or spoof a 'hashed' flag) through the declared source\u2192sink path with the transformations list empty. Additionally, self.start_port and self.end_port are user-controlled ORM fields the contract fails to declare as sources, and unsalted single-round SHA-256 does not neutralize the secret-storage property the save sink cares about for a flag value."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "c1ebca57fe8b2444b3b95fdd7468c9084139f7b05b13cacee0a999b940c2f18c"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/models.py"
+                },
+                "region": {
+                  "startLine": 23,
+                  "endLine": 29
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'result' reaches LogOutput boundary 'console.log'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "c66963d81cdc189892c0e193edbbcdee91c2edd8dbef230e09e46f1f1468c7b4"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/static/Lab/ssrf.js"
+                },
+                "region": {
+                  "startLine": 73,
+                  "endLine": 82
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'os.getcwd' reaches FileSystemPath boundary 'rmtree'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "cc3a6b293ee0f37647d90ad4712e9aa1045183adeadfb1b9babc318f1c6f6987"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "uninstaller.py"
+                },
+                "region": {
+                  "startLine": 97,
+                  "endLine": 136
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-94",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 5 high-severity findings (CWE-94). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'function_str' reaches CodeEvaluation boundary 'ImageMath.eval' | Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval' | Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval' | Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval' | Tainted data from 'request.POST.get' reaches CodeEvaluation boundary 'ImageMath.eval'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "cddfa29f4a81267fdab39f2e8481daed5407d74e806c29e45f22e06eebb47149"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 574,
+                  "endLine": 605
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-1336",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-1336). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches TemplateRenderer boundary 'render'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "ce68bc3c67a28bd57cf48b1df82ca228992c372e5e2be9756cacb2f4d319e66d"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1003,
+                  "endLine": 1008
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-319",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-319). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from '<expr>' reaches NetworkTransmission boundary 's.connect_ex'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "dac5af7914103b1aecb45518d073a07924f8c26d54c55b3fd1063e838093bc59"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/utility.py"
+                },
+                "region": {
+                  "startLine": 3,
+                  "endLine": 10
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-502",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-502). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'file' reaches UnsafeDeserialization boundary 'yaml.load'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "e7cf07935f028c461b8aa6ea664631a111a7660a67e66c5c2a5ebe714a492640"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 551,
+                  "endLine": 569
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-113",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-113). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request.COOKIES' reaches HTTPHeader boundary 'response.set_cookie'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "e82d273b2f8997b55b0ad95875c48c73fc4a8270ca13e2790918105d9488627a"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 1090,
+                  "endLine": 1110
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 2 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'request' reaches LogOutput boundary 'Log' | Tainted data from 'request.POST['password'], request.POST['username']' reaches LogOutput boundary 'L.info'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "f27e78dba591bd86b6c56dc2f3d70cb23ed403654f3bb0f94e3f2245259d9e05"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/playground/A9/api.py"
+                },
+                "region": {
+                  "startLine": 8,
+                  "endLine": 33
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-22",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 1 high-severity finding (CWE-22). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'filename' reaches FileSystemPath boundary 'open'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "f54187368d5cf7856712fc90c04524c5dd9fc416312812474492378dfece76ef"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/views.py"
+                },
+                "region": {
+                  "startLine": 918,
+                  "endLine": 933
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CWE-117",
+          "level": "error",
+          "message": {
+            "text": "Acutis checked your contract against this code and reported 5 high-severity findings (CWE-117). The issue cards below show where data flows from a source into a sensitive sink. | Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write' | Tainted data from 'self.style.ERROR' reaches LogOutput boundary 'self.stderr.write' | Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write' | Tainted data from '<expr>' reaches LogOutput boundary 'self.stdout.write' | Tainted data from 'self.style.SUCCESS' reaches LogOutput boundary 'self.stdout.write'"
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "f79a8eb6775ab142776f1270d4e1de9ba5dcc56ee597fffbf9880ca096242825"
+          },
+          "properties": {
+            "bucket": "must-fix",
+            "status": "verified",
+            "kernelDecision": "BLOCK_VIOLATION",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "challenge/management/commands/populate_challenges.py"
+                },
+                "region": {
+                  "startLine": 13,
+                  "endLine": 44
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "acutis-audit/review-refuted",
+          "level": "warning",
+          "message": {
+            "text": "adversarial reviewer refuted the certification: jwt.decode is declared as VerifiesSignature, but the code accepts the HS256 hardcoded secret 'csrf_vulneribility' and, more critically, the username from the decoded JWT payload flows unsanitized into render as the template's balance context and into an ORM lookup; furthermore the JWT secret is trivially weak/hardcoded so an attacker can forge tokens, meaning the 'signature verification' transform does not actually neutralize attacker control over username."
+          },
+          "partialFingerprints": {
+            "acutisChunkHash/v1": "fae2cc51181bb390c5be58a3932cc3c5626d9fcb61a760a955838272850fcec7"
+          },
+          "properties": {
+            "bucket": "undetermined",
+            "status": "review-refuted",
+            "kernelDecision": "ALLOW",
+            "provenanceTier": "reader-inferred",
+            "contractSignature": "verified"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "introduction/mitre.py"
+                },
+                "region": {
+                  "startLine": 178,
+                  "endLine": 189
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

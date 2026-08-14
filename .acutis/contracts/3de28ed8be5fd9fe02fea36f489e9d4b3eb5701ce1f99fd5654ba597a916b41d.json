@@ -1,0 +1,52 @@
+{
+  "chunk_hash": "3de28ed8be5fd9fe02fea36f489e9d4b3eb5701ce1f99fd5654ba597a916b41d",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "UserData.objects.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "UserData.objects.create"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "generate_api_key"
+      },
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "UserData.objects.get"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 84,
+    "path": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py",
+    "start_line": 69
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "jrRNfBClXxZe5vTSvu7gqOqo+AjL0cj1JnHp75XAXzd+k7luBLiKJH0nqekpApQk4xYXdczbbjmbErRFkmTtDw=="
+  }
+}

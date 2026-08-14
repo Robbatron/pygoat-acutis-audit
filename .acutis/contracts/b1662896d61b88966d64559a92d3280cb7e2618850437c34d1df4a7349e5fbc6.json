@@ -1,0 +1,76 @@
+{
+  "chunk_hash": "b1662896d61b88966d64559a92d3280cb7e2618850437c34d1df4a7349e5fbc6",
+  "contract": {
+    "sinks": [
+      {
+        "category": "OutboundHTTPRequest",
+        "name": "fetch"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "formdata.append"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "response.text"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "fetch.then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "then.catch"
+      },
+      {
+        "category": "LogOutput",
+        "name": "console.log"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "JSON.parse"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "alert"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.getElementById"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "document.classList.add"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "document.getElementById"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "javascript",
+  "location": {
+    "end_line": 84,
+    "path": "introduction/static/Lab/ssrf.js",
+    "start_line": 58
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "gLSDV2jhgG+2x7QcCwETc1zUFlvnQWPiqBH12SacDkWahXlyevfuF20GVHgp6dSUFYn/dUvOouJxswfvRK1OBA=="
+  }
+}

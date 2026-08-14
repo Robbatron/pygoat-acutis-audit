@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "8a82d9d59453f8ea4fab8be27b8f9d8b60e1628518eabef42da8e74acca44e68",
+  "reason": "The view passes only a hardcoded template name to render with no context data; the request object is used solely for a method check, so no user-controlled value reaches any sink. Labeling render as SafeOutput is immaterial here since nothing attacker-influenced flows into it.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "Txud0th41QWJ5RqsKFEiafZWDtrVTd616k1KwgnXRY1YlsQX+KEuxhKiJEjgxifPIMJgf2I0HgsNUy157+MlCA=="
+  },
+  "verdict": "upheld"
+}

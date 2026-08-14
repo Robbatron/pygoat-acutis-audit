@@ -1,0 +1,44 @@
+{
+  "chunk_hash": "5a3c672a757ef44bcd7064cd85bd8c2aa6ccd33902a2083045cef8b1699e288b",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "super"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "super(NewUserForm, self).save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "user.save"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "self.cleaned_data['email']"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 19,
+    "path": "introduction/forms.py",
+    "start_line": 14
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "YgazPAqndSoGgEEZexwcEn/rh3j+OaHC3DSxJLeviolNDVbUcUevYYYZB0dlQPRSmsMdVu4foLoBSSPJHVibAg=="
+  }
+}

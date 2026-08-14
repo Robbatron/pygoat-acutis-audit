@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "6618cca7642d9a394667e6e5578b6865fbc89c5258551f2cd87017404d79401b",
+  "reason": "The view renders a hardcoded template path with no context data; the request object flows only into render() as the standard request argument, never into the template name or any interpreted content. No undeclared user-controlled data reaches an HTML, path, or other dangerous interpretation point.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "yZJizUSaZagK765DYHL6AvyR7ZDWv/bL/HzOe+pInPrhVYgzSZIS6VGSP/S1hGVoGypfUd9QVEYGmHKBWwujCw=="
+  },
+  "verdict": "upheld"
+}

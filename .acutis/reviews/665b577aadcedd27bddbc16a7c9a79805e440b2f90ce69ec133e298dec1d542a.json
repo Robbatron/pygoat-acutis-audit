@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "665b577aadcedd27bddbc16a7c9a79805e440b2f90ce69ec133e298dec1d542a",
+  "reason": "Every sink argument is a constant: messages.info receives a hardcoded string, redirect receives the literal URL name 'index', and logout only consumes the request to clear session state. No data read from the request object or any other user-influenced source flows into any sink, so the empty source list causes no missed flow (the view's GET-based logout CSRF weakness is a design issue outside taint-flow scope).",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "vkksHc+4gJXWh3YxobVgZeHkd/ZSuqm+JVuu644vvkvVRnnlayKuP4700D+lPBkF1SnN8WCTaBKQFBmkcOawCg=="
+  },
+  "verdict": "upheld"
+}

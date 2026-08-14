@@ -1,0 +1,43 @@
+{
+  "chunk_hash": "69dd9da92788a5e067a56e48c68d2d8fe8c328bad36c4e630b5b37028283bb60",
+  "contract": {
+    "sinks": [
+      {
+        "category": "LogOutput",
+        "name": "print"
+      },
+      {
+        "category": "CommandExecution",
+        "name": "subprocess.check_call"
+      },
+      {
+        "category": "CommandExecution",
+        "name": "subprocess.run"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "which"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 54,
+    "path": "uninstaller.py",
+    "start_line": 33
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "r0/VhirTe8m3BCBUC+w3NAcQEd1/zaHTIyDMtErsxJWNX3uwMsDNlJPRnqpmN4z0FnRIG46cJQTnb8nAsCMdBA=="
+  }
+}

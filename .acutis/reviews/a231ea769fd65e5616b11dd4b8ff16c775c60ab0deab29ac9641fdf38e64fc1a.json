@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "a231ea769fd65e5616b11dd4b8ff16c775c60ab0deab29ac9641fdf38e64fc1a",
+  "reason": "The view renders a fixed template name with no context data; the only user-controlled object (request) is passed to render solely as the framework request handle, and no attribute of it flows into the template name, context, or any other sink. I found no undeclared source-to-sink flow to refute the certification.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "8JbEQj1m8R15cdrXlAgP+KSNdKvQtaqsYkM2Ogs0RuBWn12mFTBoW5Bru2Sm3FV44EbwSxdh/iDAffVs9gXbCQ=="
+  },
+  "verdict": "upheld"
+}

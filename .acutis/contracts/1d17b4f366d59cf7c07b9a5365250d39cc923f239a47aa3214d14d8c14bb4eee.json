@@ -1,0 +1,76 @@
+{
+  "chunk_hash": "1d17b4f366d59cf7c07b9a5365250d39cc923f239a47aa3214d14d8c14bb4eee",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "request.GET.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.POST.get"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "request.COOKIES.get"
+      },
+      {
+        "category": "HTTPHeader",
+        "name": "html.set_cookie"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "otp.objects.filter"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "otp.objects.filter(id=1).update"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "otp.objects.filter(id=2).update"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "randint"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.GET.get"
+      },
+      {
+        "kind": "call",
+        "name": "request.POST.get"
+      },
+      {
+        "kind": "call",
+        "name": "request.COOKIES.get"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 518,
+    "path": "introduction/views.py",
+    "start_line": 493
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "zdCRdqgj+B0jDKAnC7eO6fSZpfTpzCZb1JYWKnS9XPELp/Q9BcT9vXfwRkVzMajahWvFnKS3L7dboiPAmjD/Cw=="
+  }
+}

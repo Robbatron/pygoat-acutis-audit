@@ -1,0 +1,56 @@
+{
+  "chunk_hash": "c1ebca57fe8b2444b3b95fdd7468c9084139f7b05b13cacee0a999b940c2f18c",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "ValidationError"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "hashlib.sha256"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "hashlib.sha256(self.flag.encode('utf-8')).hexdigest"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "self.flag.encode"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "super"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "super(Challenge, self).save"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "field",
+        "name": "self.flag"
+      }
+    ],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 29,
+    "path": "challenge/models.py",
+    "start_line": 23
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "jSibg21p+50JG5p6O0PkOhQvTrT4VsVgs8lQwrVXaPINbDOK71QMQDj6twulnDg0/3LO1YW+8UCszMtd614fCA=="
+  }
+}

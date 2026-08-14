@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "5a3c672a757ef44bcd7064cd85bd8c2aa6ccd33902a2083045cef8b1699e288b",
+  "reason": "The only user-controlled input, self.cleaned_data['email'] (already validated by the Django form layer), is assigned to a model attribute and persisted via Django's ORM save(), which parameterizes SQL; no sink here interprets the input as HTML, SQL text, a command, a path, or code, so the SafeOutput classification of super().save and user.save is accurate.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "gM3eY70E0tnVFgqbTWDCmO+DKLEMKHr937Qtfr0VYvuGS0gzCPYXSgWqjTbeIKhOjyqZXIammIFvDeshU7OmCA=="
+  },
+  "verdict": "upheld"
+}

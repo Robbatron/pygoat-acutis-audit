@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "d10d2870514156daa8f810b300dfbd39c926f0bfc949d9113c10d7470c925abb",
+  "reason": "The only user-controlled values (request.POST username/password) are used solely in equality comparisons and never flow into any sink; both render calls use hardcoded template paths with literal-only boolean contexts (Django auto-escaping applies regardless), and redirect targets a constant 'login'. Hardcoded credentials are a weakness but not an un-neutralized source-to-sink flow, so the certification stands.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "7i7BVVlNQkZYFyY6/0C0Av7U3W2SWCgqG033iF/yCvniCOUWe/VJOBBgV7bNtqa2zGTROH0KJA0EDsR4NrMRDQ=="
+  },
+  "verdict": "upheld"
+}

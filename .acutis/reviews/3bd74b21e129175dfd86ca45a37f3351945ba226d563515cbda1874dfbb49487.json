@@ -1,0 +1,12 @@
+{
+  "chunk_hash": "3bd74b21e129175dfd86ca45a37f3351945ba226d563515cbda1874dfbb49487",
+  "reason": "The view renders a fixed template literal on GET with no context data; the request object is passed to render only as the framework request argument, and no user-controlled value reaches any HTML, SQL, path, or code sink. The non-GET path returning None is a robustness bug but not an injection flow, so the certification stands.",
+  "recorded_at": "2026-08-14",
+  "reviewer_model": "claude-fable-5",
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "DW5Ch8yBAJa1vjKDLMnMFniVRoQyot2QQcMHw8Xb1Re07HX9v1ow0o+tUMzC9Iw8su5kT8M5QNozPccm3eSABw=="
+  },
+  "verdict": "upheld"
+}

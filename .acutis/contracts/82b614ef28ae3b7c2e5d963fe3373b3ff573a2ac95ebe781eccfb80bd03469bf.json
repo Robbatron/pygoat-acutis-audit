@@ -1,0 +1,31 @@
+{
+  "chunk_hash": "82b614ef28ae3b7c2e5d963fe3373b3ff573a2ac95ebe781eccfb80bd03469bf",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "render"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 18,
+    "path": "dockerized_labs/sensitive_data_exposure/dataexposure/views.py",
+    "start_line": 16
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "qCW0Iw1vkqH/AQHoL7HuJwc+wr0ZUUF93FrIi6uv6C3L31YSNgXwCdqNX0Jfj8folE4ozV6bF8ynJ2nnDb3VBQ=="
+  }
+}

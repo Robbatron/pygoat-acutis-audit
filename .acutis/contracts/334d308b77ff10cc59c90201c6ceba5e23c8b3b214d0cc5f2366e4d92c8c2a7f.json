@@ -1,0 +1,65 @@
+{
+  "chunk_hash": "334d308b77ff10cc59c90201c6ceba5e23c8b3b214d0cc5f2366e4d92c8c2a7f",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "flash"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "url_for"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "datetime.now"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "users.items"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "call",
+        "name": "request.form.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "f\"{email}:{datetime.now()}\".encode",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "hashlib.md5",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "hashlib.md5(f\"{email}:{datetime.now()}\".encode()).hexdigest",
+        "transformation_effect": "PreservesProperties"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 95,
+    "path": "dockerized_labs/broken_auth_lab/app.py",
+    "start_line": 79
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "/B/60oo40zw+mXaPj5qyRXWZmRmUBf/FyLcpV4ExBWBS3r1Ma49esosD0obn0UT+LE/pis1ddS+2+e7rV/vJDw=="
+  }
+}

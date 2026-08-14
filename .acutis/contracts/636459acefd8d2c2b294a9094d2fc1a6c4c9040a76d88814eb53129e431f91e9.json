@@ -1,0 +1,31 @@
+{
+  "chunk_hash": "636459acefd8d2c2b294a9094d2fc1a6c4c9040a76d88814eb53129e431f91e9",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "document.getElementById"
+      }
+    ],
+    "sources": [],
+    "transformations": [],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "javascript",
+  "location": {
+    "end_line": 11,
+    "path": "introduction/static/js/a9.js",
+    "start_line": 8
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "GNPEGKpJ8DzRBmd5kj7txL3JSp66Yj/OwvuphadPPGir41m3tmZGvEM1Bnpioh2+Gyc+2X0VWvNCqr4k1Dh7BA=="
+  }
+}

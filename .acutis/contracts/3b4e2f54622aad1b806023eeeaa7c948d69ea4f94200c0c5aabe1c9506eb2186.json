@@ -1,0 +1,58 @@
+{
+  "chunk_hash": "3b4e2f54622aad1b806023eeeaa7c948d69ea4f94200c0c5aabe1c9506eb2186",
+  "contract": {
+    "sinks": [
+      {
+        "arg_roles": {
+          "0": "TemplateData",
+          "1": "TemplateSource",
+          "2": "TemplateData"
+        },
+        "category": "TemplateRenderer",
+        "name": "render"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "param",
+        "name": "request.POST.get"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "username.strip",
+        "transformation_effect": "PreservesProperties"
+      },
+      {
+        "name": "username.replace",
+        "transformation_effect": "NoEffect"
+      },
+      {
+        "name": "username.replace(\"<script>\", \"\").replace",
+        "transformation_effect": "NoEffect"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 120,
+    "path": "introduction/views.py",
+    "start_line": 106
+  },
+  "provenance": {
+    "model": "claude-fable-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "354hS1XrZZJxXBy/QvXOM/SOm8lWYZi0LDWR9vAsPdjqwyUkfORNgbwfNVmtupdU8xOfzx/ywrm4GOD4e5tyAQ=="
+  }
+}

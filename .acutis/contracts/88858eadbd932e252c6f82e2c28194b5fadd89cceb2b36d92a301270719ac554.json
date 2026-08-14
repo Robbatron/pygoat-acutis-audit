@@ -1,0 +1,57 @@
+{
+  "chunk_hash": "88858eadbd932e252c6f82e2c28194b5fadd89cceb2b36d92a301270719ac554",
+  "contract": {
+    "sinks": [
+      {
+        "category": "SafeOutput",
+        "name": "CSRF_user_tbl.objects.filter"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "recipent.save"
+      },
+      {
+        "category": "SafeOutput",
+        "name": "User[0].save"
+      },
+      {
+        "category": "HTTPRedirect",
+        "name": "redirect"
+      }
+    ],
+    "sources": [
+      {
+        "kind": "cookie",
+        "name": "request.COOKIES['auth_cookiee']"
+      }
+    ],
+    "transformations": [
+      {
+        "name": "jwt.decode",
+        "transformation_effect": "VerifiesSignature"
+      },
+      {
+        "name": "int",
+        "transformation_effect": "NarrowsToNumber"
+      }
+    ],
+    "version": "1.0"
+  },
+  "dependency_hashes": [],
+  "language": "python",
+  "location": {
+    "end_line": 210,
+    "path": "introduction/mitre.py",
+    "start_line": 191
+  },
+  "provenance": {
+    "model": "claude-opus-5",
+    "recorded_at": "2026-08-14",
+    "tier": "reader-inferred"
+  },
+  "signature": {
+    "keyid": "d755a6d0aed7bce9411eddb6cbba815653de8e335736c162e54161c7dea3c2f6",
+    "payload_type": "application/vnd.acutis.store-entry+json",
+    "sig": "wQWvlsxxoiGp5bOD5wZNNrsj+yBSxUU6b0A+Odl/H8UfITsCZTd4ubHLaC/1N38e4ObY5NUdFwffHPblE/ALAQ=="
+  }
+}
