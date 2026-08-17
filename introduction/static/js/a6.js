@@ -1,3 +1,11 @@
+function sanitizeForLog(value) {
+    var text = typeof value === "string" ? value : JSON.stringify(value);
+    if (text === undefined) {
+        text = String(value);
+    }
+    return text.replace(/[\r\n]/g, " ");
+}
+
 event5 = function(){
     var code = document.getElementById('a6_t1').value
     var myHeaders = new Headers();
@@ -18,7 +26,7 @@ event5 = function(){
             alert("code saved");
         }  // parse JSON string into object
     })
-    .catch(error => console.log('error', error));
+    .catch(error => console.log('error', sanitizeForLog(error)));
 }
 
 event6 = function(){
@@ -37,7 +45,7 @@ event6 = function(){
     .then(response => response.text())
     .then(result => {
         let data = JSON.parse(result);  // parse JSON string into object
-        console.log(data.vulns);
+        console.log(sanitizeForLog(data.vulns));
         document.getElementById("a6_d5").style.display = 'flex';
         // document.getElementById("a6_d5").innerText =  data.vulns;
 
@@ -47,8 +55,8 @@ event6 = function(){
             vuln_div.innerText = JSON.stringify(vuln)   ;
             document.getElementById("a6_d5").appendChild(vuln_div);
         }
-        
+
     })
-    .catch(error => console.log('error', error));
+    .catch(error => console.log('error', sanitizeForLog(error)));
 }
 
