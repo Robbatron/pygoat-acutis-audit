@@ -4,15 +4,19 @@ from django.views.decorators.csrf import csrf_exempt
 from .main import Log
 
 
+def _neutralize_log_value(value):
+    return value.replace("\r", "").replace("\n", "")
+
+
 @csrf_exempt
 def log_function_target(request):
-    L = Log(request)
+    L = Log(_neutralize_log_value(request.method))
     if request.method == "GET":
         L.info("GET request")
         return JsonResponse({"message":"normal get request", "method":"get"},status = 200)
     if request.method == "POST":
-        username = request.POST['username']
-        password = request.POST['password']
+        username = _neutralize_log_value(request.POST['username'])
+        password = _neutralize_log_value(request.POST['password'])
         L.info(f"POST request with username {username} and password {password}")
         if username == "admin" and password == "admin":
             return JsonResponse({"message":"Loged in successfully", "method":"post"},status = 200)
