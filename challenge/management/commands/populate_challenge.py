@@ -17,6 +17,9 @@ class Command(BaseCommand):
                 except:
                     pass
         except FileNotFoundError:
-            raise CommandError("File not found: {}".format(filename))
+            message = "File not found: {}".format(filename)
+            message = message.replace("\r", "")
+            message = message.replace("\n", "")
+            raise CommandError(message)
 
 
