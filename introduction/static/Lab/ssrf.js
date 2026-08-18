@@ -55,6 +55,12 @@ function frame3to4(){
 }
 
 
+function sanitizeForLog(value) {
+    var str = String(value);
+    var sanitized = str.replace(/[\r\n]/g, '');
+    return sanitized;
+}
+
 function checkcode(){
     var python_code = document.getElementById('python').value
     var html_code = document.getElementById('html').value
@@ -67,11 +73,11 @@ function checkcode(){
         body: formdata,
         redirect: 'follow'
       };
-      
+
     fetch("api/ssrf", requestOptions)
     .then(response => response.text())
     .then((result) => {
-        console.log(result);
+        console.log(sanitizeForLog(result));
         var obj = JSON.parse(result);
         alert(obj.message);
         if (obj.passed == 1 ){
@@ -80,5 +86,5 @@ function checkcode(){
             document.getElementById('ssrf-frame-5').style.display = 'flex';
         }
     })
-    .catch(error => console.log('error', error));
+    .catch(error => console.log(sanitizeForLog(`error: ${error}`)));
 }
